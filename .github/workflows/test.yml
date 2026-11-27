@@ -1,0 +1,26 @@
+name: tests
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  test:
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-latest, windows-latest, macos-latest]
+        python: ["3.10", "3.13"]
+    runs-on: ${{ matrix.os }}
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python }}
+      - name: Install test extras (Playwright for the rendered audit, jsonschema for the schema test)
+        run: |
+          python -m pip install playwright jsonschema
+          python -m playwright install --with-deps chromium
+      - name: Matrix is reproducible from tools/build_matrix.py, scripts and audits pass their tests
+        run: python -m unittest discover -s tests -v

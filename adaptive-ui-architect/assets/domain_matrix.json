@@ -1,0 +1,6425 @@
+{
+ "version": "1.0.0",
+ "about": "Industry design profiles for Adaptive UI Architect. Light palettes are hand-picked from physical materials; dark variants, muted, border and on-accent colors are derived in OKLCH and corrected to meet WCAG 2.2 contrast (text >= 7:1, muted >= 4.5:1, accent >= 4.5:1 on bg, on-accent >= 4.5:1, strong borders >= 3:1). Fonts are Google Fonts variable families.",
+ "palettes": {
+  "graphite-brass": {
+   "material": "Graphite and aged brass",
+   "light": {
+    "bg": {
+     "hex": "#F6F4EF",
+     "oklch": "oklch(96.7% 0.007 88.6)"
+    },
+    "surface": {
+     "hex": "#FFFFFF",
+     "oklch": "oklch(100.0% 0.000 0.0)"
+    },
+    "text": {
+     "hex": "#1C1B19",
+     "oklch": "oklch(22.2% 0.004 84.6)"
+    },
+    "muted": {
+     "hex": "#67635A",
+     "oklch": "oklch(50.1% 0.015 86.9)"
+    },
+    "border": {
+     "hex": "#DBD6CA",
+     "oklch": "oklch(87.7% 0.017 88.0)"
+    },
+    "border_strong": {
+     "hex": "#8A867D",
+     "oklch": "oklch(62.1% 0.014 86.9)"
+    },
+    "accent": {
+     "hex": "#956719",
+     "oklch": "oklch(54.9% 0.106 75.1)"
+    },
+    "on_accent": {
+     "hex": "#FFFFFF",
+     "oklch": "oklch(100.0% 0.000 0.0)"
+    },
+    "contrast": {
+     "text_on_surface": 17.21,
+     "muted_on_bg": 5.44,
+     "accent_on_bg": 4.51,
+     "on_accent_on_accent": 4.96,
+     "border_strong_on_bg": 3.3
+    }
+   },
+   "dark": {
+    "bg": {
+     "hex": "#130F09",
+     "oklch": "oklch(17.1% 0.014 77.8)"
+    },
+    "surface": {
+     "hex": "#1E1912",
+     "oklch": "oklch(21.7% 0.015 76.1)"
+    },
+    "text": {
+     "hex": "#EEEBE7",
+     "oklch": "oklch(94.1% 0.006 75.4)"
+    },
+    "muted": {
+     "hex": "#AEAAA5",
+     "oklch": "oklch(74.0% 0.008 73.7)"
+    },
+    "border": {
+     "hex": "#322D27",
+     "oklch": "oklch(30.0% 0.013 72.3)"
+    },
+    "border_strong": {
+     "hex": "#767169",
+     "oklch": "oklch(55.1% 0.014 79.7)"
+    },
+    "accent": {
+     "hex": "#D3A15A",
+     "oklch": "oklch(74.1% 0.107 74.5)"
+    },
+    "on_accent": {
+     "hex": "#130F09",
+     "oklch": "oklch(17.1% 0.014 77.8)"
+    },
+    "contrast": {
+     "text_on_surface": 14.69,
+     "muted_on_bg": 8.27,
+     "accent_on_bg": 8.2,
+     "on_accent_on_accent": 8.2,
+     "border_strong_on_bg": 3.94
+    }
+   }
+  },
+  "terracotta-clay": {
+   "material": "Fired terracotta and raw clay",
+   "light": {
+    "bg": {
+     "hex": "#FBF6F1",
+     "oklch": "oklch(97.6% 0.009 67.7)"
+    },
+    "surface": {
+     "hex": "#FFFFFF",
+     "oklch": "oklch(100.0% 0.000 0.0)"
+    },
+    "text": {
+     "hex": "#2A1D17",
+     "oklch": "oklch(24.5% 0.023 45.9)"
+    },
+    "muted": {
+     "hex": "#725E55",
+     "oklch": "oklch(49.9% 0.030 45.6)"
+    },
+    "border": {
+     "hex": "#E2D7CD",
+     "oklch": "oklch(88.5% 0.018 64.9)"
+    },
+    "border_strong": {
+     "hex": "#968177",
+     "oklch": "oklch(62.0% 0.030 47.0)"
+    },
+    "accent": {
+     "hex": "#B4532A",
+     "oklch": "oklch(55.7% 0.137 41.9)"
+    },
+    "on_accent": {
+     "hex": "#FFFFFF",
+     "oklch": "oklch(100.0% 0.000 0.0)"
+    },
+    "contrast": {
+     "text_on_surface": 16.32,
+     "muted_on_bg": 5.67,
+     "accent_on_bg": 4.64,
+     "on_accent_on_accent": 4.99,
+     "border_strong_on_bg": 3.43
+    }
+   },
+   "dark": {
+    "bg": {
+     "hex": "#150D0B",
+     "oklch": "oklch(16.9% 0.015 34.5)"
+    },
+    "surface": {
+     "hex": "#201714",
+     "oklch": "oklch(21.5% 0.016 39.2)"
+    },
+    "text": {
+     "hex": "#F0E9E7",
+     "oklch": "oklch(93.9% 0.008 36.6)"
+    },
+    "muted": {
+     "hex": "#B1A9A5",
+     "oklch": "oklch(74.0% 0.011 48.6)"
+    },
+    "border": {
+     "hex": "#352B27",
+     "oklch": "oklch(29.9% 0.016 43.0)"
+    },
+    "border_strong": {
+     "hex": "#7B6F6A",
+     "oklch": "oklch(55.1% 0.017 44.1)"
+    },
+    "accent": {
+     "hex": "#F28B62",
+     "oklch": "oklch(73.9% 0.137 42.1)"
+    },
+    "on_accent": {
+     "hex": "#150D0B",
+     "oklch": "oklch(16.9% 0.015 34.5)"
+    },
+    "contrast": {
+     "text_on_surface": 14.67,
+     "muted_on_bg": 8.3,
+     "accent_on_bg": 7.9,
+     "on_accent_on_accent": 7.9,
+     "border_strong_on_bg": 3.95
+    }
+   }
+  },
+  "sage-linen": {
+   "material": "Sage leaves on undyed linen",
+   "light": {
+    "bg": {
+     "hex": "#F5F6F0",
+     "oklch": "oklch(97.1% 0.008 114.2)"
+    },
+    "surface": {
+     "hex": "#FFFFFF",
+     "oklch": "oklch(100.0% 0.000 0.0)"
+    },
+    "text": {
+     "hex": "#1E241D",
+     "oklch": "oklch(25.2% 0.016 141.1)"
+    },
+    "muted": {
+     "hex": "#5B675A",
+     "oklch": "oklch(49.9% 0.025 143.1)"
+    },
+    "border": {
+     "hex": "#D7D9CC",
+     "oklch": "oklch(88.0% 0.018 113.9)"
+    },
+    "border_strong": {
+     "hex": "#7E8A7C",
+     "oklch": "oklch(61.9% 0.025 141.2)"
+    },
+    "accent": {
+     "hex": "#4F6B45",
+     "oklch": "oklch(49.5% 0.067 137.7)"
+    },
+    "on_accent": {
+     "hex": "#FFFFFF",
+     "oklch": "oklch(100.0% 0.000 0.0)"
+    },
+    "contrast": {
+     "text_on_surface": 15.85,
+     "muted_on_bg": 5.47,
+     "accent_on_bg": 5.49,
+     "on_accent_on_accent": 5.96,
+     "border_strong_on_bg": 3.32
+    }
+   },
+   "dark": {
+    "bg": {
+     "hex": "#0E100D",
+     "oklch": "oklch(17.0% 0.007 135.0)"
+    },
+    "surface": {
+     "hex": "#171B16",
+     "oklch": "oklch(21.6% 0.011 139.4)"
+    },
+    "text": {
+     "hex": "#EAECE9",
+     "oklch": "oklch(94.1% 0.005 134.9)"
+    },
+    "muted": {
+     "hex": "#A9ACA8",
+     "oklch": "oklch(74.1% 0.007 137.8)"
+    },
+    "border": {
+     "hex": "#2C2F2B",
+     "oklch": "oklch(30.1% 0.008 137.8)"
+    },
+    "border_strong": {
+     "hex": "#6F736E",
+     "oklch": "oklch(55.0% 0.009 139.4)"
+    },
+    "accent": {
+     "hex": "#97B58C",
+     "oklch": "oklch(74.0% 0.066 137.4)"
+    },
+    "on_accent": {
+     "hex": "#0E100D",
+     "oklch": "oklch(17.0% 0.007 135.0)"
+    },
+    "contrast": {
+     "text_on_surface": 14.67,
+     "muted_on_bg": 8.33,
+     "accent_on_bg": 8.47,
+     "on_accent_on_accent": 8.47,
+     "border_strong_on_bg": 3.96
+    }
+   }
+  },
+  "harbor-navy": {
+   "material": "Harbor navy and sailcloth",
+   "light": {
+    "bg": {
+     "hex": "#F3F5F8",
+     "oklch": "oklch(96.9% 0.005 258.3)"
+    },
+    "surface": {
+     "hex": "#FFFFFF",
+     "oklch": "oklch(100.0% 0.000 0.0)"
+    },
+    "text": {
+     "hex": "#121A26",
+     "oklch": "oklch(21.6% 0.027 258.3)"
+    },
+    "muted": {
+     "hex": "#596475",
+     "oklch": "oklch(50.0% 0.030 259.0)"
+    },
+    "border": {
+     "hex": "#D2D8E1",
+     "oklch": "oklch(88.0% 0.014 258.3)"
+    },
+    "border_strong": {
+     "hex": "#7B8799",
+     "oklch": "oklch(62.0% 0.031 258.4)"
+    },
+    "accent": {
+     "hex": "#1F4E8C",
+     "oklch": "oklch(42.6% 0.115 256.6)"
+    },
+    "on_accent": {
+     "hex": "#FFFFFF",
+     "oklch": "oklch(100.0% 0.000 0.0)"
+    },
+    "contrast": {
+     "text_on_surface": 17.48,
+     "muted_on_bg": 5.49,
+     "accent_on_bg": 7.61,
+     "on_accent_on_accent": 8.31,
+     "border_strong_on_bg": 3.33
+    }
+   },
+   "dark": {
+    "bg": {
+     "hex": "#0C1015",
+     "oklch": "oklch(17.1% 0.012 254.2)"
+    },
+    "surface": {
+     "hex": "#151A21",
+     "oklch": "oklch(21.6% 0.016 256.8)"
+    },
+    "text": {
+     "hex": "#E8EBF0",
+     "oklch": "oklch(93.9% 0.007 260.7)"
+    },
+    "muted": {
+     "hex": "#A7ABB1",
+     "oklch": "oklch(74.0% 0.010 258.3)"
+    },
+    "border": {
+     "hex": "#292E35",
+     "oklch": "oklch(29.9% 0.015 256.8)"
+    },
+    "border_strong": {
+     "hex": "#6C727A",
+     "oklch": "oklch(55.0% 0.014 255.6)"
+    },
+    "accent": {
+     "hex": "#7BADF2",
+     "oklch": "oklch(74.0% 0.114 256.6)"
+    },
+    "on_accent": {
+     "hex": "#0C1015",
+     "oklch": "oklch(17.1% 0.012 254.2)"
+    },
+    "contrast": {
+     "text_on_surface": 14.62,
+     "muted_on_bg": 8.27,
+     "accent_on_bg": 8.27,
+     "on_accent_on_accent": 8.27,
+     "border_strong_on_bg": 3.93
+    }
+   }
+  },
+  "surgical-teal": {
+   "material": "Surgical teal on sterile white",
+   "light": {
+    "bg": {
+     "hex": "#F4F8F8",
+     "oklch": "oklch(97.6% 0.004 197.1)"
+    },
+    "surface": {
+     "hex": "#FFFFFF",
+     "oklch": "oklch(100.0% 0.000 0.0)"
+    },
+    "text": {
+     "hex": "#102221",
+     "oklch": "oklch(23.6% 0.024 191.1)"
+    },
+    "muted": {
+     "hex": "#506967",
+     "oklch": "oklch(50.0% 0.030 190.2)"
+    },
+    "border": {
+     "hex": "#CFDDDD",
+     "oklch": "oklch(88.7% 0.015 196.9)"
+    },
+    "border_strong": {
+     "hex": "#728C8A",
+     "oklch": "oklch(61.9% 0.030 190.7)"
+    },
+    "accent": {
+     "hex": "#0F766E",
+     "oklch": "oklch(51.1% 0.086 186.4)"
+    },
+    "on_accent": {
+     "hex": "#FFFFFF",
+     "oklch": "oklch(100.0% 0.000 0.0)"
+    },
+    "contrast": {
+     "text_on_surface": 16.5,
+     "muted_on_bg": 5.52,
+     "accent_on_bg": 5.12,
+     "on_accent_on_accent": 5.47,
+     "border_strong_on_bg": 3.36
+    }
+   },
+   "dark": {
+    "bg": {
+     "hex": "#0A1110",
+     "oklch": "oklch(17.0% 0.011 185.4)"
+    },
+    "surface": {
+     "hex": "#131B1A",
+     "oklch": "oklch(21.4% 0.012 186.9)"
+    },
+    "text": {
+     "hex": "#E7ECEC",
+     "oklch": "oklch(93.9% 0.005 197.1)"
+    },
+    "muted": {
+     "hex": "#A6ACAB",
+     "oklch": "oklch(73.9% 0.007 185.2)"
+    },
+    "border": {
+     "hex": "#28302F",
+     "oklch": "oklch(30.1% 0.011 187.4)"
+    },
+    "border_strong": {
+     "hex": "#6B7472",
+     "oklch": "oklch(55.1% 0.011 181.1)"
+    },
+    "accent": {
+     "hex": "#65BDB3",
+     "oklch": "oklch(74.1% 0.087 185.9)"
+    },
+    "on_accent": {
+     "hex": "#0A1110",
+     "oklch": "oklch(17.0% 0.011 185.4)"
+    },
+    "contrast": {
+     "text_on_surface": 14.68,
+     "muted_on_bg": 8.28,
+     "accent_on_bg": 8.62,
+     "on_accent_on_accent": 8.62,
+     "border_strong_on_bg": 3.97
+    }
+   }
+  },
+  "ledger-green": {
+   "material": "Banker's ledger green and paper",
+   "light": {
+    "bg": {
+     "hex": "#F5F7F4",
+     "oklch": "oklch(97.4% 0.004 134.8)"
+    },
+    "surface": {
+     "hex": "#FFFFFF",
+     "oklch": "oklch(100.0% 0.000 0.0)"
+    },
+    "text": {
+     "hex": "#131A14",
+     "oklch": "oklch(20.8% 0.016 149.0)"
+    },
+    "muted": {
+     "hex": "#59685B",
+     "oklch": "oklch(50.1% 0.027 149.0)"
+    },
+    "border": {
+     "hex": "#D5DBD1",
+     "oklch": "oklch(88.4% 0.015 132.5)"
+    },
+    "border_strong": {
+     "hex": "#7C8B7E",
+     "oklch": "oklch(62.1% 0.026 149.2)"
+    },
+    "accent": {
+     "hex": "#1E6B43",
+     "oklch": "oklch(47.0% 0.099 156.2)"
+    },
+    "on_accent": {
+     "hex": "#FFFFFF",
+     "oklch": "oklch(100.0% 0.000 0.0)"
+    },
+    "contrast": {
+     "text_on_surface": 17.71,
+     "muted_on_bg": 5.48,
+     "accent_on_bg": 6.02,
+     "on_accent_on_accent": 6.48,
+     "border_strong_on_bg": 3.33
+    }
+   },
+   "dark": {
+    "bg": {
+     "hex": "#0B110D",
+     "oklch": "oklch(17.0% 0.013 155.7)"
+    },
+    "surface": {
+     "hex": "#141B17",
+     "oklch": "oklch(21.3% 0.013 160.0)"
+    },
+    "text": {
+     "hex": "#E8ECE9",
+     "oklch": "oklch(93.9% 0.006 153.8)"
+    },
+    "muted": {
+     "hex": "#A7ACA9",
+     "oklch": "oklch(74.0% 0.007 160.0)"
+    },
+    "border": {
+     "hex": "#29302B",
+     "oklch": "oklch(30.1% 0.013 154.5)"
+    },
+    "border_strong": {
+     "hex": "#6C746F",
+     "oklch": "oklch(55.1% 0.012 158.6)"
+    },
+    "accent": {
+     "hex": "#74BE91",
+     "oklch": "oklch(74.1% 0.099 156.3)"
+    },
+    "on_accent": {
+     "hex": "#0B110D",
+     "oklch": "oklch(17.0% 0.013 155.7)"
+    },
+    "contrast": {
+     "text_on_surface": 14.69,
+     "muted_on_bg": 8.29,
+     "accent_on_bg": 8.65,
+     "on_accent_on_accent": 8.65,
+     "border_strong_on_bg": 3.97
+    }
+   }
+  },
+  "ink-paper": {
+   "material": "Letterpress ink on cotton paper",
+   "light": {
+    "bg": {
+     "hex": "#FAF8F3",
+     "oklch": "oklch(97.9% 0.007 88.6)"
+    },
+    "surface": {
+     "hex": "#FFFFFF",
+     "oklch": "oklch(100.0% 0.000 0.0)"
+    },
+    "text": {
+     "hex": "#161514",
+     "oklch": "oklch(19.6% 0.003 67.7)"
+    },
+    "muted": {
+     "hex": "#68625C",
+     "oklch": "oklch(50.0% 0.012 67.5)"
+    },
+    "border": {
+     "hex": "#DFDACE",
+     "oklch": "oklch(88.9% 0.017 88.0)"
+    },
+    "border_strong": {
+     "hex": "#8B857E",
+     "oklch": "oklch(62.0% 0.013 71.8)"
+    },
+    "accent": {
+     "hex": "#A3262A",
+     "oklch": "oklch(47.3% 0.161 24.4)"
+    },
+    "on_accent": {
+     "hex": "#FFFFFF",
+     "oklch": "oklch(100.0% 0.000 0.0)"
+    },
+    "contrast": {
+     "text_on_surface": 18.24,
+     "muted_on_bg": 5.67,
+     "accent_on_bg": 6.9,
+     "on_accent_on_accent": 7.32,
+     "border_strong_on_bg": 3.44
+    }
+   },
+   "dark": {
+    "bg": {
+     "hex": "#150D0C",
+     "oklch": "oklch(17.0% 0.014 26.8)"
+    },
+    "surface": {
+     "hex": "#201716",
+     "oklch": "oklch(21.5% 0.015 25.7)"
+    },
+    "text": {
+     "hex": "#F2E9E8",
+     "oklch": "oklch(94.1% 0.010 25.1)"
+    },
+    "muted": {
+     "hex": "#B3A8A7",
+     "oklch": "oklch(74.1% 0.013 23.8)"
+    },
+    "border": {
+     "hex": "#372A29",
+     "oklch": "oklch(30.0% 0.020 23.4)"
+    },
+    "border_strong": {
+     "hex": "#7D6D6C",
+     "oklch": "oklch(54.9% 0.020 22.1)"
+    },
+    "accent": {
+     "hex": "#FD807A",
+     "oklch": "oklch(74.1% 0.153 24.3)"
+    },
+    "on_accent": {
+     "hex": "#150D0C",
+     "oklch": "oklch(17.0% 0.014 26.8)"
+    },
+    "contrast": {
+     "text_on_surface": 14.72,
+     "muted_on_bg": 8.29,
+     "accent_on_bg": 7.81,
+     "on_accent_on_accent": 7.81,
+     "border_strong_on_bg": 3.91
+    }
+   }
+  },
+  "carbon-phosphor": {
+   "material": "Carbon black and phosphor terminal green",
+   "light": {
+    "bg": {
+     "hex": "#F4F5F7",
+     "oklch": "oklch(97.0% 0.003 264.5)"
+    },
+    "surface": {
+     "hex": "#FFFFFF",
+     "oklch": "oklch(100.0% 0.000 0.0)"
+    },
+    "text": {
+     "hex": "#0F1115",
+     "oklch": "oklch(17.7% 0.009 264.3)"
+    },
+    "muted": {
+     "hex": "#5E636E",
+     "oklch": "oklch(49.9% 0.019 266.1)"
+    },
+    "border": {
+     "hex": "#D3D8E0",
+     "oklch": "oklch(88.1% 0.012 259.8)"
+    },
+    "border_strong": {
+     "hex": "#808692",
+     "oklch": "oklch(61.9% 0.019 264.4)"
+    },
+    "accent": {
+     "hex": "#157F3C",
+     "oklch": "oklch(52.4% 0.137 149.9)"
+    },
+    "on_accent": {
+     "hex": "#FFFFFF",
+     "oklch": "oklch(100.0% 0.000 0.0)"
+    },
+    "contrast": {
+     "text_on_surface": 18.9,
+     "muted_on_bg": 5.52,
+     "accent_on_bg": 4.66,
+     "on_accent_on_accent": 5.08,
+     "border_strong_on_bg": 3.35
+    }
+   },
+   "dark": {
+    "bg": {
+     "hex": "#0B110C",
+     "oklch": "oklch(16.9% 0.014 149.6)"
+    },
+    "surface": {
+     "hex": "#141C16",
+     "oklch": "oklch(21.6% 0.017 152.5)"
+    },
+    "text": {
+     "hex": "#E7EDE8",
+     "oklch": "oklch(94.0% 0.009 150.7)"
+    },
+    "muted": {
+     "hex": "#A6ADA7",
+     "oklch": "oklch(74.0% 0.012 149.8)"
+    },
+    "border": {
+     "hex": "#283029",
+     "oklch": "oklch(29.9% 0.017 148.7)"
+    },
+    "border_strong": {
+     "hex": "#6B746D",
+     "oklch": "oklch(54.9% 0.015 152.4)"
+    },
+    "accent": {
+     "hex": "#64C37B",
+     "oklch": "oklch(74.1% 0.138 149.8)"
+    },
+    "on_accent": {
+     "hex": "#0B110C",
+     "oklch": "oklch(16.9% 0.014 149.6)"
+    },
+    "contrast": {
+     "text_on_surface": 14.64,
+     "muted_on_bg": 8.33,
+     "accent_on_bg": 8.76,
+     "on_accent_on_accent": 8.76,
+     "border_strong_on_bg": 3.95
+    }
+   }
+  },
+  "basalt-lava": {
+   "material": "Basalt rock and cooling lava",
+   "light": {
+    "bg": {
+     "hex": "#F6F4F3",
+     "oklch": "oklch(96.8% 0.003 48.7)"
+    },
+    "surface": {
+     "hex": "#FFFFFF",
+     "oklch": "oklch(100.0% 0.000 0.0)"
+    },
+    "text": {
+     "hex": "#1B1716",
+     "oklch": "oklch(20.9% 0.007 34.3)"
+    },
+    "muted": {
+     "hex": "#6C605D",
+     "oklch": "oklch(50.0% 0.016 34.3)"
+    },
+    "border": {
+     "hex": "#DED5D0",
+     "oklch": "oklch(87.9% 0.012 51.3)"
+    },
+    "border_strong": {
+     "hex": "#908380",
+     "oklch": "oklch(62.1% 0.016 33.1)"
+    },
+    "accent": {
+     "hex": "#C2410C",
+     "oklch": "oklch(55.3% 0.174 38.4)"
+    },
+    "on_accent": {
+     "hex": "#FFFFFF",
+     "oklch": "oklch(100.0% 0.000 0.0)"
+    },
+    "contrast": {
+     "text_on_surface": 17.79,
+     "muted_on_bg": 5.52,
+     "accent_on_bg": 4.72,
+     "on_accent_on_accent": 5.18,
+     "border_strong_on_bg": 3.33
+    }
+   },
+   "dark": {
+    "bg": {
+     "hex": "#150D0B",
+     "oklch": "oklch(16.9% 0.015 34.5)"
+    },
+    "surface": {
+     "hex": "#201714",
+     "oklch": "oklch(21.5% 0.016 39.2)"
+    },
+    "text": {
+     "hex": "#F2E9E6",
+     "oklch": "oklch(94.0% 0.011 39.4)"
+    },
+    "muted": {
+     "hex": "#B3A8A4",
+     "oklch": "oklch(74.0% 0.014 41.2)"
+    },
+    "border": {
+     "hex": "#372B27",
+     "oklch": "oklch(30.1% 0.019 39.3)"
+    },
+    "border_strong": {
+     "hex": "#7D6E69",
+     "oklch": "oklch(55.1% 0.020 39.3)"
+    },
+    "accent": {
+     "hex": "#FC845D",
+     "oklch": "oklch(74.0% 0.156 38.6)"
+    },
+    "on_accent": {
+     "hex": "#150D0B",
+     "oklch": "oklch(16.9% 0.015 34.5)"
+    },
+    "contrast": {
+     "text_on_surface": 14.72,
+     "muted_on_bg": 8.27,
+     "accent_on_bg": 7.86,
+     "on_accent_on_accent": 7.86,
+     "border_strong_on_bg": 3.94
+    }
+   }
+  },
+  "glacier-ice": {
+   "material": "Glacier ice and meltwater",
+   "light": {
+    "bg": {
+     "hex": "#F2F7F9",
+     "oklch": "oklch(97.3% 0.006 223.5)"
+    },
+    "surface": {
+     "hex": "#FFFFFF",
+     "oklch": "oklch(100.0% 0.000 0.0)"
+    },
+    "text": {
+     "hex": "#0F1D24",
+     "oklch": "oklch(22.1% 0.024 231.0)"
+    },
+    "muted": {
+     "hex": "#526771",
+     "oklch": "oklch(50.0% 0.030 228.5)"
+    },
+    "border": {
+     "hex": "#CEDBE0",
+     "oklch": "oklch(88.3% 0.016 222.7)"
+    },
+    "border_strong": {
+     "hex": "#748A95",
+     "oklch": "oklch(62.0% 0.030 229.5)"
+    },
+    "accent": {
+     "hex": "#0E6E8C",
+     "oklch": "oklch(50.2% 0.092 226.1)"
+    },
+    "on_accent": {
+     "hex": "#FFFFFF",
+     "oklch": "oklch(100.0% 0.000 0.0)"
+    },
+    "contrast": {
+     "text_on_surface": 17.19,
+     "muted_on_bg": 5.5,
+     "accent_on_bg": 5.36,
+     "on_accent_on_accent": 5.79,
+     "border_strong_on_bg": 3.35
+    }
+   },
+   "dark": {
+    "bg": {
+     "hex": "#0A1013",
+     "oklch": "oklch(16.8% 0.011 229.9)"
+    },
+    "surface": {
+     "hex": "#131B1E",
+     "oklch": "oklch(21.6% 0.013 222.8)"
+    },
+    "text": {
+     "hex": "#E7ECEE",
+     "oklch": "oklch(94.0% 0.006 223.5)"
+    },
+    "muted": {
+     "hex": "#A6ACAE",
+     "oklch": "oklch(74.0% 0.007 219.6)"
+    },
+    "border": {
+     "hex": "#282F32",
+     "oklch": "oklch(30.0% 0.011 225.5)"
+    },
+    "border_strong": {
+     "hex": "#6B7377",
+     "oklch": "oklch(55.0% 0.012 229.0)"
+    },
+    "accent": {
+     "hex": "#65B7D7",
+     "oklch": "oklch(74.0% 0.092 225.6)"
+    },
+    "on_accent": {
+     "hex": "#0A1013",
+     "oklch": "oklch(16.8% 0.011 229.9)"
+    },
+    "contrast": {
+     "text_on_surface": 14.65,
+     "muted_on_bg": 8.33,
+     "accent_on_bg": 8.49,
+     "on_accent_on_accent": 8.49,
+     "border_strong_on_bg": 3.96
+    }
+   }
+  },
+  "kelp-ocean": {
+   "material": "Kelp forest and deep ocean",
+   "light": {
+    "bg": {
+     "hex": "#F1F6F4",
+     "oklch": "oklch(96.9% 0.006 170.4)"
+    },
+    "surface": {
+     "hex": "#FFFFFF",
+     "oklch": "oklch(100.0% 0.000 0.0)"
+    },
+    "text": {
+     "hex": "#0E1F1C",
+     "oklch": "oklch(22.3% 0.024 181.5)"
+    },
+    "muted": {
+     "hex": "#516964",
+     "oklch": "oklch(50.0% 0.030 180.9)"
+    },
+    "border": {
+     "hex": "#CDDBD5",
+     "oklch": "oklch(87.9% 0.017 168.4)"
+    },
+    "border_strong": {
+     "hex": "#738C87",
+     "oklch": "oklch(61.9% 0.030 181.8)"
+    },
+    "accent": {
+     "hex": "#13675A",
+     "oklch": "oklch(46.3% 0.079 179.4)"
+    },
+    "on_accent": {
+     "hex": "#FFFFFF",
+     "oklch": "oklch(100.0% 0.000 0.0)"
+    },
+    "contrast": {
+     "text_on_surface": 17.05,
+     "muted_on_bg": 5.41,
+     "accent_on_bg": 6.17,
+     "on_accent_on_accent": 6.74,
+     "border_strong_on_bg": 3.3
+    }
+   },
+   "dark": {
+    "bg": {
+     "hex": "#0B110F",
+     "oklch": "oklch(17.0% 0.010 172.7)"
+    },
+    "surface": {
+     "hex": "#141B1A",
+     "oklch": "oklch(21.5% 0.011 185.8)"
+    },
+    "text": {
+     "hex": "#E8ECEB",
+     "oklch": "oklch(94.0% 0.004 179.7)"
+    },
+    "muted": {
+     "hex": "#A7ACAB",
+     "oklch": "oklch(74.0% 0.006 183.0)"
+    },
+    "border": {
+     "hex": "#292F2E",
+     "oklch": "oklch(29.9% 0.009 184.7)"
+    },
+    "border_strong": {
+     "hex": "#6C7372",
+     "oklch": "oklch(54.9% 0.009 186.7)"
+    },
+    "accent": {
+     "hex": "#71BBAC",
+     "oklch": "oklch(73.9% 0.078 179.6)"
+    },
+    "on_accent": {
+     "hex": "#0B110F",
+     "oklch": "oklch(17.0% 0.010 172.7)"
+    },
+    "contrast": {
+     "text_on_surface": 14.67,
+     "muted_on_bg": 8.29,
+     "accent_on_bg": 8.54,
+     "on_accent_on_accent": 8.54,
+     "border_strong_on_bg": 3.93
+    }
+   }
+  },
+  "oak-leather": {
+   "material": "Oak panelling and saddle leather",
+   "light": {
+    "bg": {
+     "hex": "#F7F4EE",
+     "oklch": "oklch(96.8% 0.009 84.6)"
+    },
+    "surface": {
+     "hex": "#FFFFFF",
+     "oklch": "oklch(100.0% 0.000 0.0)"
+    },
+    "text": {
+     "hex": "#1F1A14",
+     "oklch": "oklch(22.2% 0.014 72.1)"
+    },
+    "muted": {
+     "hex": "#6C6155",
+     "oklch": "oklch(49.9% 0.023 69.7)"
+    },
+    "border": {
+     "hex": "#DCD6C9",
+     "oklch": "oklch(87.7% 0.019 86.2)"
+    },
+    "border_strong": {
+     "hex": "#8F8477",
+     "oklch": "oklch(61.9% 0.023 72.0)"
+    },
+    "accent": {
+     "hex": "#7A4A1E",
+     "oklch": "oklch(45.6% 0.087 60.0)"
+    },
+    "on_accent": {
+     "hex": "#FFFFFF",
+     "oklch": "oklch(100.0% 0.000 0.0)"
+    },
+    "contrast": {
+     "text_on_surface": 17.27,
+     "muted_on_bg": 5.5,
+     "accent_on_bg": 6.77,
+     "on_accent_on_accent": 7.43,
+     "border_strong_on_bg": 3.34
+    }
+   },
+   "dark": {
+    "bg": {
+     "hex": "#130E0B",
+     "oklch": "oklch(16.9% 0.011 52.7)"
+    },
+    "surface": {
+     "hex": "#1E1814",
+     "oklch": "oklch(21.5% 0.012 55.6)"
+    },
+    "text": {
+     "hex": "#EEEAE8",
+     "oklch": "oklch(94.0% 0.005 48.7)"
+    },
+    "muted": {
+     "hex": "#AEAAA6",
+     "oklch": "oklch(74.0% 0.007 67.7)"
+    },
+    "border": {
+     "hex": "#322D29",
+     "oklch": "oklch(30.1% 0.010 61.1)"
+    },
+    "border_strong": {
+     "hex": "#76706C",
+     "oklch": "oklch(54.9% 0.010 56.2)"
+    },
+    "accent": {
+     "hex": "#D49E72",
+     "oklch": "oklch(74.0% 0.087 60.0)"
+    },
+    "on_accent": {
+     "hex": "#130E0B",
+     "oklch": "oklch(16.9% 0.011 52.7)"
+    },
+    "contrast": {
+     "text_on_surface": 14.69,
+     "muted_on_bg": 8.31,
+     "accent_on_bg": 8.16,
+     "on_accent_on_accent": 8.16,
+     "border_strong_on_bg": 3.93
+    }
+   }
+  },
+  "marble-gold": {
+   "material": "Carrara marble and gold leaf",
+   "light": {
+    "bg": {
+     "hex": "#FAF9F6",
+     "oklch": "oklch(98.2% 0.004 91.4)"
+    },
+    "surface": {
+     "hex": "#FFFFFF",
+     "oklch": "oklch(100.0% 0.000 0.0)"
+    },
+    "text": {
+     "hex": "#191816",
+     "oklch": "oklch(20.9% 0.004 84.6)"
+    },
+    "muted": {
+     "hex": "#67635A",
+     "oklch": "oklch(50.1% 0.015 86.9)"
+    },
+    "border": {
+     "hex": "#DFDBD1",
+     "oklch": "oklch(89.2% 0.014 88.7)"
+    },
+    "border_strong": {
+     "hex": "#8A867D",
+     "oklch": "oklch(62.1% 0.014 86.9)"
+    },
+    "accent": {
+     "hex": "#8A6D2C",
+     "oklch": "oklch(55.0% 0.090 84.7)"
+    },
+    "on_accent": {
+     "hex": "#FFFFFF",
+     "oklch": "oklch(100.0% 0.000 0.0)"
+    },
+    "contrast": {
+     "text_on_surface": 17.74,
+     "muted_on_bg": 5.68,
+     "accent_on_bg": 4.63,
+     "on_accent_on_accent": 4.88,
+     "border_strong_on_bg": 3.45
+    }
+   },
+   "dark": {
+    "bg": {
+     "hex": "#120F0A",
+     "oklch": "oklch(17.0% 0.011 80.4)"
+    },
+    "surface": {
+     "hex": "#1C1913",
+     "oklch": "oklch(21.5% 0.012 84.5)"
+    },
+    "text": {
+     "hex": "#EDEBE7",
+     "oklch": "oklch(94.0% 0.006 84.6)"
+    },
+    "muted": {
+     "hex": "#ADAAA6",
+     "oklch": "oklch(73.9% 0.007 75.4)"
+    },
+    "border": {
+     "hex": "#302D28",
+     "oklch": "oklch(29.9% 0.010 80.7)"
+    },
+    "border_strong": {
+     "hex": "#74716B",
+     "oklch": "oklch(54.9% 0.010 84.6)"
+    },
+    "accent": {
+     "hex": "#C5A766",
+     "oklch": "oklch(74.1% 0.091 85.5)"
+    },
+    "on_accent": {
+     "hex": "#120F0A",
+     "oklch": "oklch(17.0% 0.011 80.4)"
+    },
+    "contrast": {
+     "text_on_surface": 14.73,
+     "muted_on_bg": 8.26,
+     "accent_on_bg": 8.28,
+     "on_accent_on_accent": 8.28,
+     "border_strong_on_bg": 3.93
+    }
+   }
+  },
+  "concrete-safety": {
+   "material": "Poured concrete and safety amber",
+   "light": {
+    "bg": {
+     "hex": "#F3F3F1",
+     "oklch": "oklch(96.4% 0.003 106.4)"
+    },
+    "surface": {
+     "hex": "#FFFFFF",
+     "oklch": "oklch(100.0% 0.000 0.0)"
+    },
+    "text": {
+     "hex": "#1A1A18",
+     "oklch": "oklch(21.7% 0.004 106.7)"
+    },
+    "muted": {
+     "hex": "#64645B",
+     "oklch": "oklch(50.0% 0.014 106.9)"
+    },
+    "border": {
+     "hex": "#D6D6CD",
+     "oklch": "oklch(87.4% 0.012 106.6)"
+    },
+    "border_strong": {
+     "hex": "#87877D",
+     "oklch": "oklch(62.0% 0.015 106.8)"
+    },
+    "accent": {
+     "hex": "#B45309",
+     "oklch": "oklch(55.5% 0.146 49.0)"
+    },
+    "on_accent": {
+     "hex": "#FFFFFF",
+     "oklch": "oklch(100.0% 0.000 0.0)"
+    },
+    "contrast": {
+     "text_on_surface": 17.43,
+     "muted_on_bg": 5.38,
+     "accent_on_bg": 4.52,
+     "on_accent_on_accent": 5.02,
+     "border_strong_on_bg": 3.26
+    }
+   },
+   "dark": {
+    "bg": {
+     "hex": "#150E0A",
+     "oklch": "oklch(17.2% 0.014 51.2)"
+    },
+    "surface": {
+     "hex": "#201713",
+     "oklch": "oklch(21.4% 0.017 45.2)"
+    },
+    "text": {
+     "hex": "#F0EAE6",
+     "oklch": "oklch(94.1% 0.008 56.3)"
+    },
+    "muted": {
+     "hex": "#B1A9A4",
+     "oklch": "oklch(74.0% 0.012 54.4)"
+    },
+    "border": {
+     "hex": "#352B26",
+     "oklch": "oklch(29.9% 0.017 48.1)"
+    },
+    "border_strong": {
+     "hex": "#7B6F69",
+     "oklch": "oklch(55.1% 0.018 48.4)"
+    },
+    "accent": {
+     "hex": "#F38C51",
+     "oklch": "oklch(74.0% 0.145 48.9)"
+    },
+    "on_accent": {
+     "hex": "#150E0A",
+     "oklch": "oklch(17.2% 0.014 51.2)"
+    },
+    "contrast": {
+     "text_on_surface": 14.76,
+     "muted_on_bg": 8.26,
+     "accent_on_bg": 7.9,
+     "on_accent_on_accent": 7.9,
+     "border_strong_on_bg": 3.93
+    }
+   }
+  },
+  "porcelain-cobalt": {
+   "material": "Porcelain glaze and cobalt",
+   "light": {
+    "bg": {
+     "hex": "#F6F7FA",
+     "oklch": "oklch(97.6% 0.004 271.4)"
+    },
+    "surface": {
+     "hex": "#FFFFFF",
+     "oklch": "oklch(100.0% 0.000 0.0)"
+    },
+    "text": {
+     "hex": "#141824",
+     "oklch": "oklch(21.1% 0.025 270.0)"
+    },
+    "muted": {
+     "hex": "#5C6375",
+     "oklch": "oklch(50.0% 0.030 268.5)"
+    },
+    "border": {
+     "hex": "#D6D9E3",
+     "oklch": "oklch(88.6% 0.014 272.7)"
+    },
+    "border_strong": {
+     "hex": "#7F8699",
+     "oklch": "oklch(62.1% 0.030 269.5)"
+    },
+    "accent": {
+     "hex": "#2446A6",
+     "oklch": "oklch(43.0% 0.160 265.3)"
+    },
+    "on_accent": {
+     "hex": "#FFFFFF",
+     "oklch": "oklch(100.0% 0.000 0.0)"
+    },
+    "contrast": {
+     "text_on_surface": 17.71,
+     "muted_on_bg": 5.61,
+     "accent_on_bg": 7.84,
+     "on_accent_on_accent": 8.39,
+     "border_strong_on_bg": 3.4
+    }
+   },
+   "dark": {
+    "bg": {
+     "hex": "#0C0F16",
+     "oklch": "oklch(16.9% 0.016 266.7)"
+    },
+    "surface": {
+     "hex": "#161921",
+     "oklch": "oklch(21.4% 0.016 268.9)"
+    },
+    "text": {
+     "hex": "#E8EBF2",
+     "oklch": "oklch(94.0% 0.010 267.4)"
+    },
+    "muted": {
+     "hex": "#A7ABB3",
+     "oklch": "oklch(74.0% 0.012 264.5)"
+    },
+    "border": {
+     "hex": "#292E38",
+     "oklch": "oklch(30.1% 0.019 264.2)"
+    },
+    "border_strong": {
+     "hex": "#6C727D",
+     "oklch": "oklch(55.1% 0.019 262.7)"
+    },
+    "accent": {
+     "hex": "#83A8FD",
+     "oklch": "oklch(74.0% 0.130 265.5)"
+    },
+    "on_accent": {
+     "hex": "#0C0F16",
+     "oklch": "oklch(16.9% 0.016 266.7)"
+    },
+    "contrast": {
+     "text_on_surface": 14.72,
+     "muted_on_bg": 8.32,
+     "accent_on_bg": 8.2,
+     "on_accent_on_accent": 8.2,
+     "border_strong_on_bg": 3.96
+    }
+   }
+  },
+  "cotton-indigo": {
+   "material": "Raw cotton and indigo denim",
+   "light": {
+    "bg": {
+     "hex": "#F7F7F5",
+     "oklch": "oklch(97.6% 0.003 106.4)"
+    },
+    "surface": {
+     "hex": "#FFFFFF",
+     "oklch": "oklch(100.0% 0.000 0.0)"
+    },
+    "text": {
+     "hex": "#17181F",
+     "oklch": "oklch(21.1% 0.014 278.7)"
+    },
+    "muted": {
+     "hex": "#606271",
+     "oklch": "oklch(50.0% 0.024 279.5)"
+    },
+    "border": {
+     "hex": "#DADAD1",
+     "oklch": "oklch(88.6% 0.012 106.6)"
+    },
+    "border_strong": {
+     "hex": "#838595",
+     "oklch": "oklch(62.0% 0.024 280.0)"
+    },
+    "accent": {
+     "hex": "#3C3F8F",
+     "oklch": "oklch(41.1% 0.130 277.4)"
+    },
+    "on_accent": {
+     "hex": "#FFFFFF",
+     "oklch": "oklch(100.0% 0.000 0.0)"
+    },
+    "contrast": {
+     "text_on_surface": 17.69,
+     "muted_on_bg": 5.62,
+     "accent_on_bg": 8.51,
+     "on_accent_on_accent": 9.13,
+     "border_strong_on_bg": 3.4
+    }
+   },
+   "dark": {
+    "bg": {
+     "hex": "#0E0F16",
+     "oklch": "oklch(17.1% 0.015 278.4)"
+    },
+    "surface": {
+     "hex": "#171921",
+     "oklch": "oklch(21.5% 0.016 274.0)"
+    },
+    "text": {
+     "hex": "#EAEBF0",
+     "oklch": "oklch(94.1% 0.007 277.2)"
+    },
+    "muted": {
+     "hex": "#A9AAB1",
+     "oklch": "oklch(73.9% 0.010 279.6)"
+    },
+    "border": {
+     "hex": "#2C2D36",
+     "oklch": "oklch(30.0% 0.016 280.4)"
+    },
+    "border_strong": {
+     "hex": "#6F717B",
+     "oklch": "oklch(55.0% 0.016 276.9)"
+    },
+    "accent": {
+     "hex": "#97A2FC",
+     "oklch": "oklch(74.0% 0.130 277.4)"
+    },
+    "on_accent": {
+     "hex": "#0E0F16",
+     "oklch": "oklch(17.1% 0.015 278.4)"
+    },
+    "contrast": {
+     "text_on_surface": 14.73,
+     "muted_on_bg": 8.26,
+     "accent_on_bg": 8.09,
+     "on_accent_on_accent": 8.09,
+     "border_strong_on_bg": 3.94
+    }
+   }
+  },
+  "olive-grove": {
+   "material": "Olive grove and sun-dried stone",
+   "light": {
+    "bg": {
+     "hex": "#F8F7F0",
+     "oklch": "oklch(97.5% 0.009 100.0)"
+    },
+    "surface": {
+     "hex": "#FFFFFF",
+     "oklch": "oklch(100.0% 0.000 0.0)"
+    },
+    "text": {
+     "hex": "#1D1C12",
+     "oklch": "oklch(22.4% 0.018 103.0)"
+    },
+    "muted": {
+     "hex": "#666452",
+     "oklch": "oklch(50.0% 0.028 102.1)"
+    },
+    "border": {
+     "hex": "#DCDACB",
+     "oklch": "oklch(88.6% 0.020 100.6)"
+    },
+    "border_strong": {
+     "hex": "#898774",
+     "oklch": "oklch(62.0% 0.028 102.2)"
+    },
+    "accent": {
+     "hex": "#5F6F1E",
+     "oklch": "oklch(51.2% 0.106 120.0)"
+    },
+    "on_accent": {
+     "hex": "#FFFFFF",
+     "oklch": "oklch(100.0% 0.000 0.0)"
+    },
+    "contrast": {
+     "text_on_surface": 17.11,
+     "muted_on_bg": 5.57,
+     "accent_on_bg": 5.17,
+     "on_accent_on_accent": 5.56,
+     "border_strong_on_bg": 3.38
+    }
+   },
+   "dark": {
+    "bg": {
+     "hex": "#0F100A",
+     "oklch": "oklch(17.0% 0.012 115.4)"
+    },
+    "surface": {
+     "hex": "#181B13",
+     "oklch": "oklch(21.6% 0.016 124.4)"
+    },
+    "text": {
+     "hex": "#EAECE7",
+     "oklch": "oklch(94.0% 0.007 124.5)"
+    },
+    "muted": {
+     "hex": "#AAACA6",
+     "oklch": "oklch(74.1% 0.009 121.7)"
+    },
+    "border": {
+     "hex": "#2D2F28",
+     "oklch": "oklch(30.1% 0.013 120.1)"
+    },
+    "border_strong": {
+     "hex": "#70736B",
+     "oklch": "oklch(55.0% 0.013 123.6)"
+    },
+    "accent": {
+     "hex": "#A2B566",
+     "oklch": "oklch(74.0% 0.106 120.1)"
+    },
+    "on_accent": {
+     "hex": "#0F100A",
+     "oklch": "oklch(17.0% 0.012 115.4)"
+    },
+    "contrast": {
+     "text_on_surface": 14.65,
+     "muted_on_bg": 8.34,
+     "accent_on_bg": 8.5,
+     "on_accent_on_accent": 8.5,
+     "border_strong_on_bg": 3.96
+    }
+   }
+  },
+  "espresso-crema": {
+   "material": "Espresso and crema",
+   "light": {
+    "bg": {
+     "hex": "#F8F4EF",
+     "oklch": "oklch(96.9% 0.008 73.7)"
+    },
+    "surface": {
+     "hex": "#FFFFFF",
+     "oklch": "oklch(100.0% 0.000 0.0)"
+    },
+    "text": {
+     "hex": "#21170F",
+     "oklch": "oklch(21.5% 0.022 59.9)"
+    },
+    "muted": {
+     "hex": "#706052",
+     "oklch": "oklch(50.0% 0.030 63.3)"
+    },
+    "border": {
+     "hex": "#DED6CB",
+     "oklch": "oklch(87.9% 0.017 76.1)"
+    },
+    "border_strong": {
+     "hex": "#948274",
+     "oklch": "oklch(61.9% 0.030 60.1)"
+    },
+    "accent": {
+     "hex": "#8B4A22",
+     "oklch": "oklch(48.1% 0.103 49.7)"
+    },
+    "on_accent": {
+     "hex": "#FFFFFF",
+     "oklch": "oklch(100.0% 0.000 0.0)"
+    },
+    "contrast": {
+     "text_on_surface": 17.59,
+     "muted_on_bg": 5.5,
+     "accent_on_bg": 6.19,
+     "on_accent_on_accent": 6.77,
+     "border_strong_on_bg": 3.36
+    }
+   },
+   "dark": {
+    "bg": {
+     "hex": "#140E0B",
+     "oklch": "oklch(17.0% 0.012 48.0)"
+    },
+    "surface": {
+     "hex": "#1F1814",
+     "oklch": "oklch(21.6% 0.014 51.4)"
+    },
+    "text": {
+     "hex": "#EFEAE7",
+     "oklch": "oklch(94.0% 0.007 53.4)"
+    },
+    "muted": {
+     "hex": "#AFA9A6",
+     "oklch": "oklch(73.9% 0.008 48.6)"
+    },
+    "border": {
+     "hex": "#332C28",
+     "oklch": "oklch(29.9% 0.013 51.7)"
+    },
+    "border_strong": {
+     "hex": "#78706B",
+     "oklch": "oklch(55.1% 0.013 54.3)"
+    },
+    "accent": {
+     "hex": "#DF976F",
+     "oklch": "oklch(73.9% 0.103 49.7)"
+    },
+    "on_accent": {
+     "hex": "#140E0B",
+     "oklch": "oklch(17.0% 0.012 48.0)"
+    },
+    "contrast": {
+     "text_on_surface": 14.67,
+     "muted_on_bg": 8.25,
+     "accent_on_bg": 8.01,
+     "on_accent_on_accent": 8.01,
+     "border_strong_on_bg": 3.94
+    }
+   }
+  },
+  "chalkboard": {
+   "material": "Slate chalkboard and chalk",
+   "light": {
+    "bg": {
+     "hex": "#F5F6F2",
+     "oklch": "oklch(97.1% 0.005 117.9)"
+    },
+    "surface": {
+     "hex": "#FFFFFF",
+     "oklch": "oklch(100.0% 0.000 0.0)"
+    },
+    "text": {
+     "hex": "#1B2220",
+     "oklch": "oklch(24.4% 0.011 176.2)"
+    },
+    "muted": {
+     "hex": "#576763",
+     "oklch": "oklch(49.9% 0.020 178.6)"
+    },
+    "border": {
+     "hex": "#D7D9CE",
+     "oklch": "oklch(88.1% 0.015 115.1)"
+    },
+    "border_strong": {
+     "hex": "#7A8A86",
+     "oklch": "oklch(61.9% 0.020 178.9)"
+    },
+    "accent": {
+     "hex": "#2F6F5E",
+     "oklch": "oklch(49.5% 0.072 173.3)"
+    },
+    "on_accent": {
+     "hex": "#FFFFFF",
+     "oklch": "oklch(100.0% 0.000 0.0)"
+    },
+    "contrast": {
+     "text_on_surface": 16.2,
+     "muted_on_bg": 5.49,
+     "accent_on_bg": 5.44,
+     "on_accent_on_accent": 5.91,
+     "border_strong_on_bg": 3.33
+    }
+   },
+   "dark": {
+    "bg": {
+     "hex": "#0C110F",
+     "oklch": "oklch(17.1% 0.009 169.0)"
+    },
+    "surface": {
+     "hex": "#151B19",
+     "oklch": "oklch(21.5% 0.010 173.2)"
+    },
+    "text": {
+     "hex": "#E8ECEB",
+     "oklch": "oklch(94.0% 0.004 179.7)"
+    },
+    "muted": {
+     "hex": "#A7ACAA",
+     "oklch": "oklch(74.0% 0.006 170.4)"
+    },
+    "border": {
+     "hex": "#2A2F2D",
+     "oklch": "oklch(30.0% 0.008 169.9)"
+    },
+    "border_strong": {
+     "hex": "#6D7371",
+     "oklch": "oklch(55.0% 0.008 174.2)"
+    },
+    "accent": {
+     "hex": "#7ABAA7",
+     "oklch": "oklch(74.0% 0.072 173.6)"
+    },
+    "on_accent": {
+     "hex": "#0C110F",
+     "oklch": "oklch(17.1% 0.009 169.0)"
+    },
+    "contrast": {
+     "text_on_surface": 14.66,
+     "muted_on_bg": 8.27,
+     "accent_on_bg": 8.53,
+     "on_accent_on_accent": 8.53,
+     "border_strong_on_bg": 3.94
+    }
+   }
+  },
+  "crayon-primary": {
+   "material": "Crayon red on construction paper",
+   "light": {
+    "bg": {
+     "hex": "#FFFBF2",
+     "oklch": "oklch(98.9% 0.013 86.8)"
+    },
+    "surface": {
+     "hex": "#FFFFFF",
+     "oklch": "oklch(100.0% 0.000 0.0)"
+    },
+    "text": {
+     "hex": "#1E1B16",
+     "oklch": "oklch(22.4% 0.010 80.6)"
+    },
+    "muted": {
+     "hex": "#696256",
+     "oklch": "oklch(49.9% 0.021 81.3)"
+    },
+    "border": {
+     "hex": "#E3DDCF",
+     "oklch": "oklch(89.8% 0.020 87.5)"
+    },
+    "border_strong": {
+     "hex": "#8D8579",
+     "oklch": "oklch(62.0% 0.020 78.2)"
+    },
+    "accent": {
+     "hex": "#C8372A",
+     "oklch": "oklch(55.5% 0.184 29.4)"
+    },
+    "on_accent": {
+     "hex": "#FFFFFF",
+     "oklch": "oklch(100.0% 0.000 0.0)"
+    },
+    "contrast": {
+     "text_on_surface": 17.16,
+     "muted_on_bg": 5.84,
+     "accent_on_bg": 5.04,
+     "on_accent_on_accent": 5.2,
+     "border_strong_on_bg": 3.53
+    }
+   },
+   "dark": {
+    "bg": {
+     "hex": "#150D0C",
+     "oklch": "oklch(17.0% 0.014 26.8)"
+    },
+    "surface": {
+     "hex": "#201715",
+     "oklch": "oklch(21.5% 0.015 32.7)"
+    },
+    "text": {
+     "hex": "#F2E9E7",
+     "oklch": "oklch(94.1% 0.010 32.5)"
+    },
+    "muted": {
+     "hex": "#B4A8A5",
+     "oklch": "oklch(74.1% 0.015 34.3)"
+    },
+    "border": {
+     "hex": "#372A28",
+     "oklch": "oklch(29.9% 0.020 28.4)"
+    },
+    "border_strong": {
+     "hex": "#7E6D6A",
+     "oklch": "oklch(55.0% 0.022 29.7)"
+    },
+    "accent": {
+     "hex": "#FF806E",
+     "oklch": "oklch(74.1% 0.158 29.6)"
+    },
+    "on_accent": {
+     "hex": "#150D0C",
+     "oklch": "oklch(17.0% 0.014 26.8)"
+    },
+    "contrast": {
+     "text_on_surface": 14.72,
+     "muted_on_bg": 8.3,
+     "accent_on_bg": 7.82,
+     "on_accent_on_accent": 7.82,
+     "border_strong_on_bg": 3.91
+    }
+   }
+  },
+  "clay-court": {
+   "material": "Clay tennis court and chalk lines",
+   "light": {
+    "bg": {
+     "hex": "#F8F3EE",
+     "oklch": "oklch(96.7% 0.009 67.7)"
+    },
+    "surface": {
+     "hex": "#FFFFFF",
+     "oklch": "oklch(100.0% 0.000 0.0)"
+    },
+    "text": {
+     "hex": "#221812",
+     "oklch": "oklch(22.0% 0.020 52.3)"
+    },
+    "muted": {
+     "hex": "#715F54",
+     "oklch": "oklch(50.0% 0.029 53.3)"
+    },
+    "border": {
+     "hex": "#DFD4CA",
+     "oklch": "oklch(87.6% 0.018 64.9)"
+    },
+    "border_strong": {
+     "hex": "#958276",
+     "oklch": "oklch(62.1% 0.029 54.3)"
+    },
+    "accent": {
+     "hex": "#B5471B",
+     "oklch": "oklch(54.0% 0.153 39.9)"
+    },
+    "on_accent": {
+     "hex": "#FFFFFF",
+     "oklch": "oklch(100.0% 0.000 0.0)"
+    },
+    "contrast": {
+     "text_on_surface": 17.39,
+     "muted_on_bg": 5.49,
+     "accent_on_bg": 4.91,
+     "on_accent_on_accent": 5.41,
+     "border_strong_on_bg": 3.32
+    }
+   },
+   "dark": {
+    "bg": {
+     "hex": "#150D0B",
+     "oklch": "oklch(16.9% 0.015 34.5)"
+    },
+    "surface": {
+     "hex": "#201714",
+     "oklch": "oklch(21.5% 0.016 39.2)"
+    },
+    "text": {
+     "hex": "#F1E9E7",
+     "oklch": "oklch(94.0% 0.009 34.3)"
+    },
+    "muted": {
+     "hex": "#B2A8A5",
+     "oklch": "oklch(73.9% 0.012 37.4)"
+    },
+    "border": {
+     "hex": "#362B27",
+     "oklch": "oklch(30.0% 0.018 41.0)"
+    },
+    "border_strong": {
+     "hex": "#7C6E6A",
+     "oklch": "oklch(55.0% 0.019 36.5)"
+    },
+    "accent": {
+     "hex": "#FA855C",
+     "oklch": "oklch(73.9% 0.153 39.8)"
+    },
+    "on_accent": {
+     "hex": "#150D0B",
+     "oklch": "oklch(16.9% 0.015 34.5)"
+    },
+    "contrast": {
+     "text_on_surface": 14.7,
+     "muted_on_bg": 8.26,
+     "accent_on_bg": 7.84,
+     "on_accent_on_accent": 7.84,
+     "border_strong_on_bg": 3.93
+    }
+   }
+  },
+  "asphalt-lane": {
+   "material": "Asphalt and lane-marking amber",
+   "light": {
+    "bg": {
+     "hex": "#F3F4F5",
+     "oklch": "oklch(96.7% 0.002 0.0)"
+    },
+    "surface": {
+     "hex": "#FFFFFF",
+     "oklch": "oklch(100.0% 0.000 0.0)"
+    },
+    "text": {
+     "hex": "#15171A",
+     "oklch": "oklch(20.4% 0.007 258.4)"
+    },
+    "muted": {
+     "hex": "#5D646D",
+     "oklch": "oklch(50.0% 0.017 254.7)"
+    },
+    "border": {
+     "hex": "#D1D7DE",
+     "oklch": "oklch(87.7% 0.012 252.1)"
+    },
+    "border_strong": {
+     "hex": "#808790",
+     "oklch": "oklch(62.1% 0.016 254.7)"
+    },
+    "accent": {
+     "hex": "#A0610C",
+     "oklch": "oklch(55.1% 0.119 65.6)"
+    },
+    "on_accent": {
+     "hex": "#FFFFFF",
+     "oklch": "oklch(100.0% 0.000 0.0)"
+    },
+    "contrast": {
+     "text_on_surface": 17.96,
+     "muted_on_bg": 5.43,
+     "accent_on_bg": 4.53,
+     "on_accent_on_accent": 4.99,
+     "border_strong_on_bg": 3.3
+    }
+   },
+   "dark": {
+    "bg": {
+     "hex": "#140E09",
+     "oklch": "oklch(17.0% 0.014 61.6)"
+    },
+    "surface": {
+     "hex": "#1F1812",
+     "oklch": "oklch(21.5% 0.016 62.4)"
+    },
+    "text": {
+     "hex": "#EFEAE6",
+     "oklch": "oklch(94.0% 0.008 61.4)"
+    },
+    "muted": {
+     "hex": "#B0AAA4",
+     "oklch": "oklch(74.1% 0.011 67.7)"
+    },
+    "border": {
+     "hex": "#342C26",
+     "oklch": "oklch(30.0% 0.016 59.0)"
+    },
+    "border_strong": {
+     "hex": "#787068",
+     "oklch": "oklch(55.0% 0.016 67.5)"
+    },
+    "accent": {
+     "hex": "#E39846",
+     "oklch": "oklch(74.0% 0.132 65.4)"
+    },
+    "on_accent": {
+     "hex": "#140E09",
+     "oklch": "oklch(17.0% 0.014 61.6)"
+    },
+    "contrast": {
+     "text_on_surface": 14.68,
+     "muted_on_bg": 8.33,
+     "accent_on_bg": 8.07,
+     "on_accent_on_accent": 8.07,
+     "border_strong_on_bg": 3.94
+    }
+   }
+  },
+  "granite-steel": {
+   "material": "Granite and brushed steel blue",
+   "light": {
+    "bg": {
+     "hex": "#F2F4F6",
+     "oklch": "oklch(96.6% 0.003 247.9)"
+    },
+    "surface": {
+     "hex": "#FFFFFF",
+     "oklch": "oklch(100.0% 0.000 0.0)"
+    },
+    "text": {
+     "hex": "#0F141A",
+     "oklch": "oklch(18.9% 0.015 253.2)"
+    },
+    "muted": {
+     "hex": "#5A6471",
+     "oklch": "oklch(49.9% 0.024 255.0)"
+    },
+    "border": {
+     "hex": "#D0D7DF",
+     "oklch": "oklch(87.6% 0.013 251.6)"
+    },
+    "border_strong": {
+     "hex": "#7C8795",
+     "oklch": "oklch(61.9% 0.025 254.5)"
+    },
+    "accent": {
+     "hex": "#1D5D7A",
+     "oklch": "oklch(45.2% 0.079 232.1)"
+    },
+    "on_accent": {
+     "hex": "#FFFFFF",
+     "oklch": "oklch(100.0% 0.000 0.0)"
+    },
+    "contrast": {
+     "text_on_surface": 18.5,
+     "muted_on_bg": 5.45,
+     "accent_on_bg": 6.57,
+     "on_accent_on_accent": 7.24,
+     "border_strong_on_bg": 3.31
+    }
+   },
+   "dark": {
+    "bg": {
+     "hex": "#0B1013",
+     "oklch": "oklch(16.9% 0.010 234.5)"
+    },
+    "surface": {
+     "hex": "#141A1E",
+     "oklch": "oklch(21.3% 0.012 237.3)"
+    },
+    "text": {
+     "hex": "#E8ECEE",
+     "oklch": "oklch(94.1% 0.005 228.8)"
+    },
+    "muted": {
+     "hex": "#A7ACAE",
+     "oklch": "oklch(74.1% 0.006 223.5)"
+    },
+    "border": {
+     "hex": "#292F32",
+     "oklch": "oklch(30.1% 0.010 229.2)"
+    },
+    "border_strong": {
+     "hex": "#6C7376",
+     "oklch": "oklch(55.1% 0.010 225.2)"
+    },
+    "accent": {
+     "hex": "#76B4D4",
+     "oklch": "oklch(74.0% 0.079 231.7)"
+    },
+    "on_accent": {
+     "hex": "#0B1013",
+     "oklch": "oklch(16.9% 0.010 234.5)"
+    },
+    "contrast": {
+     "text_on_surface": 14.77,
+     "muted_on_bg": 8.34,
+     "accent_on_bg": 8.43,
+     "on_accent_on_accent": 8.43,
+     "border_strong_on_bg": 3.96
+    }
+   }
+  },
+  "sandstone": {
+   "material": "Sandstone and bronze",
+   "light": {
+    "bg": {
+     "hex": "#F7F3EC",
+     "oklch": "oklch(96.5% 0.010 81.8)"
+    },
+    "surface": {
+     "hex": "#FFFFFF",
+     "oklch": "oklch(100.0% 0.000 0.0)"
+    },
+    "text": {
+     "hex": "#231E17",
+     "oklch": "oklch(23.8% 0.015 76.2)"
+    },
+    "muted": {
+     "hex": "#6C6254",
+     "oklch": "oklch(50.1% 0.025 76.3)"
+    },
+    "border": {
+     "hex": "#DDD5C8",
+     "oklch": "oklch(87.6% 0.020 80.1)"
+    },
+    "border_strong": {
+     "hex": "#8F8476",
+     "oklch": "oklch(61.9% 0.024 73.9)"
+    },
+    "accent": {
+     "hex": "#8C5A2B",
+     "oklch": "oklch(51.3% 0.091 61.6)"
+    },
+    "on_accent": {
+     "hex": "#FFFFFF",
+     "oklch": "oklch(100.0% 0.000 0.0)"
+    },
+    "contrast": {
+     "text_on_surface": 16.54,
+     "muted_on_bg": 5.41,
+     "accent_on_bg": 5.26,
+     "on_accent_on_accent": 5.81,
+     "border_strong_on_bg": 3.31
+    }
+   },
+   "dark": {
+    "bg": {
+     "hex": "#130E0B",
+     "oklch": "oklch(16.9% 0.011 52.7)"
+    },
+    "surface": {
+     "hex": "#1E1814",
+     "oklch": "oklch(21.5% 0.012 55.6)"
+    },
+    "text": {
+     "hex": "#EEEAE7",
+     "oklch": "oklch(93.9% 0.006 59.6)"
+    },
+    "muted": {
+     "hex": "#AEAAA6",
+     "oklch": "oklch(74.0% 0.007 67.7)"
+    },
+    "border": {
+     "hex": "#322D28",
+     "oklch": "oklch(30.1% 0.011 67.4)"
+    },
+    "border_strong": {
+     "hex": "#76706B",
+     "oklch": "oklch(54.9% 0.011 62.5)"
+    },
+    "accent": {
+     "hex": "#D59E6F",
+     "oklch": "oklch(74.1% 0.091 61.3)"
+    },
+    "on_accent": {
+     "hex": "#130E0B",
+     "oklch": "oklch(16.9% 0.011 52.7)"
+    },
+    "contrast": {
+     "text_on_surface": 14.68,
+     "muted_on_bg": 8.31,
+     "accent_on_bg": 8.17,
+     "on_accent_on_accent": 8.17,
+     "border_strong_on_bg": 3.93
+    }
+   }
+  },
+  "meadow": {
+   "material": "Spring meadow and tilled soil",
+   "light": {
+    "bg": {
+     "hex": "#F4F6EE",
+     "oklch": "oklch(96.9% 0.011 118.0)"
+    },
+    "surface": {
+     "hex": "#FFFFFF",
+     "oklch": "oklch(100.0% 0.000 0.0)"
+    },
+    "text": {
+     "hex": "#1A2015",
+     "oklch": "oklch(23.4% 0.022 131.2)"
+    },
+    "muted": {
+     "hex": "#5D6755",
+     "oklch": "oklch(50.0% 0.030 131.2)"
+    },
+    "border": {
+     "hex": "#D6D9CB",
+     "oklch": "oklch(87.9% 0.019 116.6)"
+    },
+    "border_strong": {
+     "hex": "#808A78",
+     "oklch": "oklch(62.0% 0.029 131.1)"
+    },
+    "accent": {
+     "hex": "#4D7C0F",
+     "oklch": "oklch(53.2% 0.141 131.6)"
+    },
+    "on_accent": {
+     "hex": "#FFFFFF",
+     "oklch": "oklch(100.0% 0.000 0.0)"
+    },
+    "contrast": {
+     "text_on_surface": 16.65,
+     "muted_on_bg": 5.45,
+     "accent_on_bg": 4.58,
+     "on_accent_on_accent": 4.99,
+     "border_strong_on_bg": 3.31
+    }
+   },
+   "dark": {
+    "bg": {
+     "hex": "#0D110A",
+     "oklch": "oklch(17.1% 0.015 132.1)"
+    },
+    "surface": {
+     "hex": "#171B13",
+     "oklch": "oklch(21.5% 0.016 129.3)"
+    },
+    "text": {
+     "hex": "#E9ECE7",
+     "oklch": "oklch(93.9% 0.007 132.4)"
+    },
+    "muted": {
+     "hex": "#A8ACA5",
+     "oklch": "oklch(73.9% 0.011 131.4)"
+    },
+    "border": {
+     "hex": "#2B3027",
+     "oklch": "oklch(30.1% 0.017 131.2)"
+    },
+    "border_strong": {
+     "hex": "#6E746A",
+     "oklch": "oklch(55.1% 0.017 132.6)"
+    },
+    "accent": {
+     "hex": "#8ABD5A",
+     "oklch": "oklch(74.0% 0.141 131.6)"
+    },
+    "on_accent": {
+     "hex": "#0D110A",
+     "oklch": "oklch(17.1% 0.015 132.1)"
+    },
+    "contrast": {
+     "text_on_surface": 14.65,
+     "muted_on_bg": 8.27,
+     "accent_on_bg": 8.63,
+     "on_accent_on_accent": 8.63,
+     "border_strong_on_bg": 3.97
+    }
+   }
+  },
+  "stain-eosin": {
+   "material": "Hematoxylin and eosin slide stain",
+   "light": {
+    "bg": {
+     "hex": "#FAF7F9",
+     "oklch": "oklch(97.9% 0.004 337.4)"
+    },
+    "surface": {
+     "hex": "#FFFFFF",
+     "oklch": "oklch(100.0% 0.000 0.0)"
+    },
+    "text": {
+     "hex": "#1E1520",
+     "oklch": "oklch(21.2% 0.025 320.1)"
+    },
+    "muted": {
+     "hex": "#6B5E6E",
+     "oklch": "oklch(50.0% 0.030 319.9)"
+    },
+    "border": {
+     "hex": "#E1D7DE",
+     "oklch": "oklch(88.9% 0.014 336.2)"
+    },
+    "border_strong": {
+     "hex": "#8F8192",
+     "oklch": "oklch(62.1% 0.030 320.3)"
+    },
+    "accent": {
+     "hex": "#9D2B6B",
+     "oklch": "oklch(48.5% 0.162 350.4)"
+    },
+    "on_accent": {
+     "hex": "#FFFFFF",
+     "oklch": "oklch(100.0% 0.000 0.0)"
+    },
+    "contrast": {
+     "text_on_surface": 17.75,
+     "muted_on_bg": 5.72,
+     "accent_on_bg": 6.6,
+     "on_accent_on_accent": 7.02,
+     "border_strong_on_bg": 3.45
+    }
+   },
+   "dark": {
+    "bg": {
+     "hex": "#140D10",
+     "oklch": "oklch(17.0% 0.013 351.1)"
+    },
+    "surface": {
+     "hex": "#1F161A",
+     "oklch": "oklch(21.3% 0.016 350.1)"
+    },
+    "text": {
+     "hex": "#F1E9EC",
+     "oklch": "oklch(94.1% 0.009 352.4)"
+    },
+    "muted": {
+     "hex": "#B2A8AC",
+     "oklch": "oklch(74.1% 0.013 351.1)"
+    },
+    "border": {
+     "hex": "#362A2F",
+     "oklch": "oklch(30.0% 0.020 351.4)"
+    },
+    "border_strong": {
+     "hex": "#7B6D73",
+     "oklch": "oklch(55.0% 0.020 350.0)"
+    },
+    "accent": {
+     "hex": "#F57CB8",
+     "oklch": "oklch(74.1% 0.162 350.7)"
+    },
+    "on_accent": {
+     "hex": "#140D10",
+     "oklch": "oklch(17.0% 0.013 351.1)"
+    },
+    "contrast": {
+     "text_on_surface": 14.82,
+     "muted_on_bg": 8.3,
+     "accent_on_bg": 7.73,
+     "on_accent_on_accent": 7.73,
+     "border_strong_on_bg": 3.91
+    }
+   }
+  },
+  "vinyl-neon": {
+   "material": "Vinyl black and neon sign pink",
+   "light": {
+    "bg": {
+     "hex": "#FAF8FB",
+     "oklch": "oklch(98.1% 0.004 314.8)"
+    },
+    "surface": {
+     "hex": "#FFFFFF",
+     "oklch": "oklch(100.0% 0.000 0.0)"
+    },
+    "text": {
+     "hex": "#17141C",
+     "oklch": "oklch(19.9% 0.016 302.0)"
+    },
+    "muted": {
+     "hex": "#666070",
+     "oklch": "oklch(50.0% 0.026 302.5)"
+    },
+    "border": {
+     "hex": "#DFD8E2",
+     "oklch": "oklch(89.1% 0.015 316.0)"
+    },
+    "border_strong": {
+     "hex": "#898394",
+     "oklch": "oklch(62.1% 0.026 301.7)"
+    },
+    "accent": {
+     "hex": "#C02561",
+     "oklch": "oklch(53.7% 0.192 3.9)"
+    },
+    "on_accent": {
+     "hex": "#FFFFFF",
+     "oklch": "oklch(100.0% 0.000 0.0)"
+    },
+    "contrast": {
+     "text_on_surface": 18.21,
+     "muted_on_bg": 5.73,
+     "accent_on_bg": 5.41,
+     "on_accent_on_accent": 5.71,
+     "border_strong_on_bg": 3.47
+    }
+   },
+   "dark": {
+    "bg": {
+     "hex": "#150D0F",
+     "oklch": "oklch(17.1% 0.014 2.1)"
+    },
+    "surface": {
+     "hex": "#201619",
+     "oklch": "oklch(21.4% 0.017 358.9)"
+    },
+    "text": {
+     "hex": "#F2E8EA",
+     "oklch": "oklch(93.9% 0.011 3.5)"
+    },
+    "muted": {
+     "hex": "#B4A7AA",
+     "oklch": "oklch(74.0% 0.016 1.7)"
+    },
+    "border": {
+     "hex": "#372A2D",
+     "oklch": "oklch(30.1% 0.020 2.9)"
+    },
+    "border_strong": {
+     "hex": "#7E6C70",
+     "oklch": "oklch(55.0% 0.023 2.9)"
+    },
+    "accent": {
+     "hex": "#FD799F",
+     "oklch": "oklch(73.9% 0.164 3.8)"
+    },
+    "on_accent": {
+     "hex": "#150D0F",
+     "oklch": "oklch(17.1% 0.014 2.1)"
+    },
+    "contrast": {
+     "text_on_surface": 14.71,
+     "muted_on_bg": 8.25,
+     "accent_on_bg": 7.67,
+     "on_accent_on_accent": 7.67,
+     "border_strong_on_bg": 3.89
+    }
+   }
+  },
+  "film-grain": {
+   "material": "Film stock and cinema velvet",
+   "light": {
+    "bg": {
+     "hex": "#F4F3F1",
+     "oklch": "oklch(96.4% 0.003 84.6)"
+    },
+    "surface": {
+     "hex": "#FFFFFF",
+     "oklch": "oklch(100.0% 0.000 0.0)"
+    },
+    "text": {
+     "hex": "#121212",
+     "oklch": "oklch(18.2% 0.000 0.0)"
+    },
+    "muted": {
+     "hex": "#65635D",
+     "oklch": "oklch(50.0% 0.010 91.6)"
+    },
+    "border": {
+     "hex": "#D9D5CC",
+     "oklch": "oklch(87.4% 0.013 86.8)"
+    },
+    "border_strong": {
+     "hex": "#88867F",
+     "oklch": "oklch(62.0% 0.011 93.6)"
+    },
+    "accent": {
+     "hex": "#A61B1B",
+     "oklch": "oklch(46.9% 0.174 27.2)"
+    },
+    "on_accent": {
+     "hex": "#FFFFFF",
+     "oklch": "oklch(100.0% 0.000 0.0)"
+    },
+    "contrast": {
+     "text_on_surface": 18.73,
+     "muted_on_bg": 5.42,
+     "accent_on_bg": 6.78,
+     "on_accent_on_accent": 7.52,
+     "border_strong_on_bg": 3.29
+    }
+   },
+   "dark": {
+    "bg": {
+     "hex": "#150D0C",
+     "oklch": "oklch(17.0% 0.014 26.8)"
+    },
+    "surface": {
+     "hex": "#201715",
+     "oklch": "oklch(21.5% 0.015 32.7)"
+    },
+    "text": {
+     "hex": "#F2E9E7",
+     "oklch": "oklch(94.1% 0.010 32.5)"
+    },
+    "muted": {
+     "hex": "#B3A8A6",
+     "oklch": "oklch(74.0% 0.013 29.9)"
+    },
+    "border": {
+     "hex": "#372A28",
+     "oklch": "oklch(29.9% 0.020 28.4)"
+    },
+    "border_strong": {
+     "hex": "#7D6D6B",
+     "oklch": "oklch(54.9% 0.021 26.3)"
+    },
+    "accent": {
+     "hex": "#FE7F73",
+     "oklch": "oklch(73.9% 0.157 27.1)"
+    },
+    "on_accent": {
+     "hex": "#150D0C",
+     "oklch": "oklch(17.0% 0.014 26.8)"
+    },
+    "contrast": {
+     "text_on_surface": 14.72,
+     "muted_on_bg": 8.28,
+     "accent_on_bg": 7.76,
+     "on_accent_on_accent": 7.76,
+     "border_strong_on_bg": 3.9
+    }
+   }
+  },
+  "parchment-ink": {
+   "material": "Parchment and iron-gall ink",
+   "light": {
+    "bg": {
+     "hex": "#F8F3E7",
+     "oklch": "oklch(96.5% 0.017 88.0)"
+    },
+    "surface": {
+     "hex": "#FFFDF8",
+     "oklch": "oklch(99.4% 0.007 88.6)"
+    },
+    "text": {
+     "hex": "#2A2218",
+     "oklch": "oklch(25.8% 0.022 72.8)"
+    },
+    "muted": {
+     "hex": "#6E6151",
+     "oklch": "oklch(50.0% 0.030 72.8)"
+    },
+    "border": {
+     "hex": "#DBD5C7",
+     "oklch": "oklch(87.4% 0.020 87.5)"
+    },
+    "border_strong": {
+     "hex": "#928473",
+     "oklch": "oklch(62.1% 0.030 72.6)"
+    },
+    "accent": {
+     "hex": "#7C2D12",
+     "oklch": "oklch(40.8% 0.116 38.2)"
+    },
+    "on_accent": {
+     "hex": "#FFFFFF",
+     "oklch": "oklch(100.0% 0.000 0.0)"
+    },
+    "contrast": {
+     "text_on_surface": 15.41,
+     "muted_on_bg": 5.43,
+     "accent_on_bg": 8.46,
+     "on_accent_on_accent": 9.37,
+     "border_strong_on_bg": 3.29
+    }
+   },
+   "dark": {
+    "bg": {
+     "hex": "#150D0B",
+     "oklch": "oklch(16.9% 0.015 34.5)"
+    },
+    "surface": {
+     "hex": "#201714",
+     "oklch": "oklch(21.5% 0.016 39.2)"
+    },
+    "text": {
+     "hex": "#F0EAE8",
+     "oklch": "oklch(94.1% 0.007 39.5)"
+    },
+    "muted": {
+     "hex": "#B0A9A7",
+     "oklch": "oklch(74.0% 0.009 36.5)"
+    },
+    "border": {
+     "hex": "#342C29",
+     "oklch": "oklch(30.1% 0.013 41.7)"
+    },
+    "border_strong": {
+     "hex": "#796F6C",
+     "oklch": "oklch(55.0% 0.013 37.4)"
+    },
+    "accent": {
+     "hex": "#EA9074",
+     "oklch": "oklch(74.0% 0.117 38.0)"
+    },
+    "on_accent": {
+     "hex": "#150D0B",
+     "oklch": "oklch(16.9% 0.015 34.5)"
+    },
+    "contrast": {
+     "text_on_surface": 14.77,
+     "muted_on_bg": 8.3,
+     "accent_on_bg": 7.99,
+     "on_accent_on_accent": 7.99,
+     "border_strong_on_bg": 3.93
+    }
+   }
+  },
+  "copper-wire": {
+   "material": "Copper wire and cable sheathing",
+   "light": {
+    "bg": {
+     "hex": "#F6F4F2",
+     "oklch": "oklch(96.8% 0.003 67.8)"
+    },
+    "surface": {
+     "hex": "#FFFFFF",
+     "oklch": "oklch(100.0% 0.000 0.0)"
+    },
+    "text": {
+     "hex": "#1C1916",
+     "oklch": "oklch(21.6% 0.007 67.4)"
+    },
+    "muted": {
+     "hex": "#6A6259",
+     "oklch": "oklch(50.1% 0.017 70.7)"
+    },
+    "border": {
+     "hex": "#DDD5CE",
+     "oklch": "oklch(87.7% 0.013 63.9)"
+    },
+    "border_strong": {
+     "hex": "#8E847B",
+     "oklch": "oklch(62.0% 0.018 64.5)"
+    },
+    "accent": {
+     "hex": "#A1501F",
+     "oklch": "oklch(52.3% 0.123 48.2)"
+    },
+    "on_accent": {
+     "hex": "#FFFFFF",
+     "oklch": "oklch(100.0% 0.000 0.0)"
+    },
+    "contrast": {
+     "text_on_surface": 17.5,
+     "muted_on_bg": 5.46,
+     "accent_on_bg": 5.2,
+     "on_accent_on_accent": 5.7,
+     "border_strong_on_bg": 3.34
+    }
+   },
+   "dark": {
+    "bg": {
+     "hex": "#150E0A",
+     "oklch": "oklch(17.2% 0.014 51.2)"
+    },
+    "surface": {
+     "hex": "#201713",
+     "oklch": "oklch(21.4% 0.017 45.2)"
+    },
+    "text": {
+     "hex": "#F0EAE7",
+     "oklch": "oklch(94.1% 0.008 48.7)"
+    },
+    "muted": {
+     "hex": "#B0A9A5",
+     "oklch": "oklch(73.9% 0.010 52.1)"
+    },
+    "border": {
+     "hex": "#342C27",
+     "oklch": "oklch(30.0% 0.015 54.0)"
+    },
+    "border_strong": {
+     "hex": "#796F6A",
+     "oklch": "oklch(54.9% 0.015 48.4)"
+    },
+    "accent": {
+     "hex": "#E99263",
+     "oklch": "oklch(74.0% 0.123 48.5)"
+    },
+    "on_accent": {
+     "hex": "#150E0A",
+     "oklch": "oklch(17.2% 0.014 51.2)"
+    },
+    "contrast": {
+     "text_on_surface": 14.77,
+     "muted_on_bg": 8.25,
+     "accent_on_bg": 7.97,
+     "on_accent_on_accent": 7.97,
+     "border_strong_on_bg": 3.91
+    }
+   }
+  },
+  "solar-cell": {
+   "material": "Solar cell navy and sun gold",
+   "light": {
+    "bg": {
+     "hex": "#F4F6F8",
+     "oklch": "oklch(97.2% 0.003 247.9)"
+    },
+    "surface": {
+     "hex": "#FFFFFF",
+     "oklch": "oklch(100.0% 0.000 0.0)"
+    },
+    "text": {
+     "hex": "#121820",
+     "oklch": "oklch(20.7% 0.018 255.7)"
+    },
+    "muted": {
+     "hex": "#596474",
+     "oklch": "oklch(50.0% 0.029 257.7)"
+    },
+    "border": {
+     "hex": "#D1D9E1",
+     "oklch": "oklch(88.2% 0.014 248.0)"
+    },
+    "border_strong": {
+     "hex": "#7B8798",
+     "oklch": "oklch(61.9% 0.029 257.1)"
+    },
+    "accent": {
+     "hex": "#976704",
+     "oklch": "oklch(55.1% 0.114 76.4)"
+    },
+    "on_accent": {
+     "hex": "#FFFFFF",
+     "oklch": "oklch(100.0% 0.000 0.0)"
+    },
+    "contrast": {
+     "text_on_surface": 17.84,
+     "muted_on_bg": 5.54,
+     "accent_on_bg": 4.55,
+     "on_accent_on_accent": 4.93,
+     "border_strong_on_bg": 3.36
+    }
+   },
+   "dark": {
+    "bg": {
+     "hex": "#130F09",
+     "oklch": "oklch(17.1% 0.014 77.8)"
+    },
+    "surface": {
+     "hex": "#1E1911",
+     "oklch": "oklch(21.7% 0.017 79.3)"
+    },
+    "text": {
+     "hex": "#EEEBE6",
+     "oklch": "oklch(94.1% 0.007 80.7)"
+    },
+    "muted": {
+     "hex": "#AEAAA5",
+     "oklch": "oklch(74.0% 0.008 73.7)"
+    },
+    "border": {
+     "hex": "#322D26",
+     "oklch": "oklch(30.0% 0.014 76.3)"
+    },
+    "border_strong": {
+     "hex": "#767169",
+     "oklch": "oklch(55.1% 0.014 79.7)"
+    },
+    "accent": {
+     "hex": "#D4A151",
+     "oklch": "oklch(74.1% 0.115 76.6)"
+    },
+    "on_accent": {
+     "hex": "#130F09",
+     "oklch": "oklch(17.1% 0.014 77.8)"
+    },
+    "contrast": {
+     "text_on_surface": 14.69,
+     "muted_on_bg": 8.27,
+     "accent_on_bg": 8.2,
+     "on_accent_on_accent": 8.2,
+     "border_strong_on_bg": 3.94
+    }
+   }
+  },
+  "hearth": {
+   "material": "Hearth brick and woven wool",
+   "light": {
+    "bg": {
+     "hex": "#F8F5F0",
+     "oklch": "oklch(97.1% 0.007 80.7)"
+    },
+    "surface": {
+     "hex": "#FFFFFF",
+     "oklch": "oklch(100.0% 0.000 0.0)"
+    },
+    "text": {
+     "hex": "#241D16",
+     "oklch": "oklch(23.7% 0.017 66.9)"
+    },
+    "muted": {
+     "hex": "#6E6153",
+     "oklch": "oklch(50.1% 0.027 69.2)"
+    },
+    "border": {
+     "hex": "#DED7CB",
+     "oklch": "oklch(88.1% 0.018 81.3)"
+    },
+    "border_strong": {
+     "hex": "#928375",
+     "oklch": "oklch(61.9% 0.028 65.3)"
+    },
+    "accent": {
+     "hex": "#9C4F2E",
+     "oklch": "oklch(51.6% 0.113 42.9)"
+    },
+    "on_accent": {
+     "hex": "#FFFFFF",
+     "oklch": "oklch(100.0% 0.000 0.0)"
+    },
+    "contrast": {
+     "text_on_surface": 16.64,
+     "muted_on_bg": 5.52,
+     "accent_on_bg": 5.41,
+     "on_accent_on_accent": 5.88,
+     "border_strong_on_bg": 3.37
+    }
+   },
+   "dark": {
+    "bg": {
+     "hex": "#150E0B",
+     "oklch": "oklch(17.2% 0.014 44.4)"
+    },
+    "surface": {
+     "hex": "#201714",
+     "oklch": "oklch(21.5% 0.016 39.2)"
+    },
+    "text": {
+     "hex": "#EFEAE8",
+     "oklch": "oklch(94.0% 0.006 43.3)"
+    },
+    "muted": {
+     "hex": "#B0A9A6",
+     "oklch": "oklch(74.0% 0.009 44.9)"
+    },
+    "border": {
+     "hex": "#342C28",
+     "oklch": "oklch(30.1% 0.014 48.2)"
+    },
+    "border_strong": {
+     "hex": "#796F6B",
+     "oklch": "oklch(55.0% 0.014 43.2)"
+    },
+    "accent": {
+     "hex": "#E79370",
+     "oklch": "oklch(74.1% 0.113 43.3)"
+    },
+    "on_accent": {
+     "hex": "#150E0B",
+     "oklch": "oklch(17.2% 0.014 44.4)"
+    },
+    "contrast": {
+     "text_on_surface": 14.74,
+     "muted_on_bg": 8.25,
+     "accent_on_bg": 8.01,
+     "on_accent_on_accent": 8.01,
+     "border_strong_on_bg": 3.91
+    }
+   }
+  },
+  "pine-trail": {
+   "material": "Pine needles and trail dirt",
+   "light": {
+    "bg": {
+     "hex": "#F3F5F0",
+     "oklch": "oklch(96.7% 0.007 124.4)"
+    },
+    "surface": {
+     "hex": "#FFFFFF",
+     "oklch": "oklch(100.0% 0.000 0.0)"
+    },
+    "text": {
+     "hex": "#172016",
+     "oklch": "oklch(23.1% 0.023 142.2)"
+    },
+    "muted": {
+     "hex": "#5A6858",
+     "oklch": "oklch(50.1% 0.030 141.7)"
+    },
+    "border": {
+     "hex": "#D4D9CD",
+     "oklch": "oklch(87.8% 0.017 125.3)"
+    },
+    "border_strong": {
+     "hex": "#7C8B7A",
+     "oklch": "oklch(62.0% 0.031 141.9)"
+    },
+    "accent": {
+     "hex": "#2F6B3A",
+     "oklch": "oklch(47.5% 0.100 147.7)"
+    },
+    "on_accent": {
+     "hex": "#FFFFFF",
+     "oklch": "oklch(100.0% 0.000 0.0)"
+    },
+    "contrast": {
+     "text_on_surface": 16.74,
+     "muted_on_bg": 5.38,
+     "accent_on_bg": 5.82,
+     "on_accent_on_accent": 6.39,
+     "border_strong_on_bg": 3.28
+    }
+   },
+   "dark": {
+    "bg": {
+     "hex": "#0C110C",
+     "oklch": "oklch(17.0% 0.013 145.0)"
+    },
+    "surface": {
+     "hex": "#151B16",
+     "oklch": "oklch(21.4% 0.013 149.9)"
+    },
+    "text": {
+     "hex": "#E9ECE9",
+     "oklch": "oklch(94.0% 0.005 145.5)"
+    },
+    "muted": {
+     "hex": "#A8ACA8",
+     "oklch": "oklch(74.0% 0.007 145.5)"
+    },
+    "border": {
+     "hex": "#2A302A",
+     "oklch": "oklch(30.1% 0.014 145.2)"
+    },
+    "border_strong": {
+     "hex": "#6D746E",
+     "oklch": "oklch(55.1% 0.012 149.7)"
+    },
+    "accent": {
+     "hex": "#7FBC87",
+     "oklch": "oklch(73.9% 0.099 147.8)"
+    },
+    "on_accent": {
+     "hex": "#0C110C",
+     "oklch": "oklch(17.0% 0.013 145.0)"
+    },
+    "contrast": {
+     "text_on_surface": 14.7,
+     "muted_on_bg": 8.29,
+     "accent_on_bg": 8.58,
+     "on_accent_on_accent": 8.58,
+     "border_strong_on_bg": 3.97
+    }
+   }
+  },
+  "sapphire-vault": {
+   "material": "Sapphire and vault steel",
+   "light": {
+    "bg": {
+     "hex": "#F4F5F8",
+     "oklch": "oklch(97.0% 0.004 271.4)"
+    },
+    "surface": {
+     "hex": "#FFFFFF",
+     "oklch": "oklch(100.0% 0.000 0.0)"
+    },
+    "text": {
+     "hex": "#121626",
+     "oklch": "oklch(20.5% 0.033 272.5)"
+    },
+    "muted": {
+     "hex": "#5D6275",
+     "oklch": "oklch(49.9% 0.031 273.6)"
+    },
+    "border": {
+     "hex": "#D4D7E1",
+     "oklch": "oklch(88.0% 0.014 272.7)"
+    },
+    "border_strong": {
+     "hex": "#808599",
+     "oklch": "oklch(61.9% 0.031 274.4)"
+    },
+    "accent": {
+     "hex": "#23367A",
+     "oklch": "oklch(35.9% 0.118 268.2)"
+    },
+    "on_accent": {
+     "hex": "#FFFFFF",
+     "oklch": "oklch(100.0% 0.000 0.0)"
+    },
+    "contrast": {
+     "text_on_surface": 17.97,
+     "muted_on_bg": 5.55,
+     "accent_on_bg": 10.25,
+     "on_accent_on_accent": 11.17,
+     "border_strong_on_bg": 3.36
+    }
+   },
+   "dark": {
+    "bg": {
+     "hex": "#0D0F16",
+     "oklch": "oklch(17.0% 0.015 272.3)"
+    },
+    "surface": {
+     "hex": "#161921",
+     "oklch": "oklch(21.4% 0.016 268.9)"
+    },
+    "text": {
+     "hex": "#E9EBF0",
+     "oklch": "oklch(94.0% 0.007 268.5)"
+    },
+    "muted": {
+     "hex": "#A8ABB1",
+     "oklch": "oklch(74.1% 0.009 264.5)"
+    },
+    "border": {
+     "hex": "#2B2E35",
+     "oklch": "oklch(30.1% 0.013 267.1)"
+    },
+    "border_strong": {
+     "hex": "#6E717A",
+     "oklch": "oklch(54.9% 0.014 271.1)"
+    },
+    "accent": {
+     "hex": "#8BA8F6",
+     "oklch": "oklch(74.1% 0.118 267.9)"
+    },
+    "on_accent": {
+     "hex": "#0D0F16",
+     "oklch": "oklch(17.0% 0.015 272.3)"
+    },
+    "contrast": {
+     "text_on_surface": 14.73,
+     "muted_on_bg": 8.32,
+     "accent_on_bg": 8.23,
+     "on_accent_on_accent": 8.23,
+     "border_strong_on_bg": 3.93
+    }
+   }
+  },
+  "cleanroom": {
+   "material": "Cleanroom white and wafer blue",
+   "light": {
+    "bg": {
+     "hex": "#F5F6F7",
+     "oklch": "oklch(97.3% 0.002 0.0)"
+    },
+    "surface": {
+     "hex": "#FFFFFF",
+     "oklch": "oklch(100.0% 0.000 0.0)"
+    },
+    "text": {
+     "hex": "#131518",
+     "oklch": "oklch(19.5% 0.007 258.4)"
+    },
+    "muted": {
+     "hex": "#5D646D",
+     "oklch": "oklch(50.0% 0.017 254.7)"
+    },
+    "border": {
+     "hex": "#D2D9E0",
+     "oklch": "oklch(88.2% 0.012 248.0)"
+    },
+    "border_strong": {
+     "hex": "#808791",
+     "oklch": "oklch(62.1% 0.017 257.2)"
+    },
+    "accent": {
+     "hex": "#0B6E99",
+     "oklch": "oklch(50.9% 0.105 235.2)"
+    },
+    "on_accent": {
+     "hex": "#FFFFFF",
+     "oklch": "oklch(100.0% 0.000 0.0)"
+    },
+    "contrast": {
+     "text_on_surface": 18.29,
+     "muted_on_bg": 5.53,
+     "accent_on_bg": 5.24,
+     "on_accent_on_accent": 5.67,
+     "border_strong_on_bg": 3.35
+    }
+   },
+   "dark": {
+    "bg": {
+     "hex": "#0A1014",
+     "oklch": "oklch(16.9% 0.013 237.7)"
+    },
+    "surface": {
+     "hex": "#131B1F",
+     "oklch": "oklch(21.6% 0.014 229.8)"
+    },
+    "text": {
+     "hex": "#E7ECEF",
+     "oklch": "oklch(94.0% 0.007 233.6)"
+    },
+    "muted": {
+     "hex": "#A6ACAF",
+     "oklch": "oklch(74.1% 0.008 228.9)"
+    },
+    "border": {
+     "hex": "#282F33",
+     "oklch": "oklch(30.0% 0.012 232.9)"
+    },
+    "border_strong": {
+     "hex": "#6B7378",
+     "oklch": "oklch(55.0% 0.012 235.0)"
+    },
+    "accent": {
+     "hex": "#63B5E4",
+     "oklch": "oklch(74.0% 0.105 235.7)"
+    },
+    "on_accent": {
+     "hex": "#0A1014",
+     "oklch": "oklch(16.9% 0.013 237.7)"
+    },
+    "contrast": {
+     "text_on_surface": 14.65,
+     "muted_on_bg": 8.33,
+     "accent_on_bg": 8.44,
+     "on_accent_on_accent": 8.44,
+     "border_strong_on_bg": 3.96
+    }
+   }
+  },
+  "rose-clay": {
+   "material": "Rose clay and rice paper",
+   "light": {
+    "bg": {
+     "hex": "#FBF6F6",
+     "oklch": "oklch(97.7% 0.005 17.2)"
+    },
+    "surface": {
+     "hex": "#FFFFFF",
+     "oklch": "oklch(100.0% 0.000 0.0)"
+    },
+    "text": {
+     "hex": "#241A1C",
+     "oklch": "oklch(23.1% 0.016 5.0)"
+    },
+    "muted": {
+     "hex": "#715D61",
+     "oklch": "oklch(49.9% 0.027 4.6)"
+    },
+    "border": {
+     "hex": "#E4D6D6",
+     "oklch": "oklch(88.7% 0.015 17.4)"
+    },
+    "border_strong": {
+     "hex": "#958084",
+     "oklch": "oklch(62.0% 0.026 4.9)"
+    },
+    "accent": {
+     "hex": "#A8445F",
+     "oklch": "oklch(52.7% 0.134 6.1)"
+    },
+    "on_accent": {
+     "hex": "#FFFFFF",
+     "oklch": "oklch(100.0% 0.000 0.0)"
+    },
+    "contrast": {
+     "text_on_surface": 16.94,
+     "muted_on_bg": 5.7,
+     "accent_on_bg": 5.36,
+     "on_accent_on_accent": 5.74,
+     "border_strong_on_bg": 3.44
+    }
+   },
+   "dark": {
+    "bg": {
+     "hex": "#150D0E",
+     "oklch": "oklch(17.0% 0.014 10.3)"
+    },
+    "surface": {
+     "hex": "#201618",
+     "oklch": "oklch(21.4% 0.017 5.2)"
+    },
+    "text": {
+     "hex": "#F0E9EA",
+     "oklch": "oklch(94.0% 0.008 7.3)"
+    },
+    "muted": {
+     "hex": "#B1A8AA",
+     "oklch": "oklch(74.0% 0.011 2.1)"
+    },
+    "border": {
+     "hex": "#352B2C",
+     "oklch": "oklch(30.1% 0.015 11.2)"
+    },
+    "border_strong": {
+     "hex": "#7A6E70",
+     "oklch": "oklch(55.0% 0.015 6.2)"
+    },
+    "accent": {
+     "hex": "#F1859E",
+     "oklch": "oklch(74.1% 0.134 6.1)"
+    },
+    "on_accent": {
+     "hex": "#150D0E",
+     "oklch": "oklch(17.0% 0.014 10.3)"
+    },
+    "contrast": {
+     "text_on_surface": 14.75,
+     "muted_on_bg": 8.26,
+     "accent_on_bg": 7.84,
+     "on_accent_on_accent": 7.84,
+     "border_strong_on_bg": 3.92
+    }
+   }
+  },
+  "mineral-spring": {
+   "material": "Mineral spring and river stone",
+   "light": {
+    "bg": {
+     "hex": "#F2F6F5",
+     "oklch": "oklch(97.0% 0.004 179.7)"
+    },
+    "surface": {
+     "hex": "#FFFFFF",
+     "oklch": "oklch(100.0% 0.000 0.0)"
+    },
+    "text": {
+     "hex": "#142019",
+     "oklch": "oklch(23.0% 0.022 158.5)"
+    },
+    "muted": {
+     "hex": "#55695D",
+     "oklch": "oklch(50.1% 0.031 158.7)"
+    },
+    "border": {
+     "hex": "#CEDBD8",
+     "oklch": "oklch(88.1% 0.015 180.7)"
+    },
+    "border_strong": {
+     "hex": "#788C7F",
+     "oklch": "oklch(62.0% 0.030 156.9)"
+    },
+    "accent": {
+     "hex": "#2F7A6B",
+     "oklch": "oklch(52.8% 0.078 177.7)"
+    },
+    "on_accent": {
+     "hex": "#FFFFFF",
+     "oklch": "oklch(100.0% 0.000 0.0)"
+    },
+    "contrast": {
+     "text_on_surface": 16.79,
+     "muted_on_bg": 5.41,
+     "accent_on_bg": 4.68,
+     "on_accent_on_accent": 5.1,
+     "border_strong_on_bg": 3.29
+    }
+   },
+   "dark": {
+    "bg": {
+     "hex": "#0B110F",
+     "oklch": "oklch(17.0% 0.010 172.7)"
+    },
+    "surface": {
+     "hex": "#141B19",
+     "oklch": "oklch(21.4% 0.011 176.0)"
+    },
+    "text": {
+     "hex": "#E8ECEB",
+     "oklch": "oklch(94.0% 0.004 179.7)"
+    },
+    "muted": {
+     "hex": "#A7ACAB",
+     "oklch": "oklch(74.0% 0.006 183.0)"
+    },
+    "border": {
+     "hex": "#292F2E",
+     "oklch": "oklch(29.9% 0.009 184.7)"
+    },
+    "border_strong": {
+     "hex": "#6C7371",
+     "oklch": "oklch(54.9% 0.009 177.1)"
+    },
+    "accent": {
+     "hex": "#72BBAA",
+     "oklch": "oklch(73.9% 0.078 177.5)"
+    },
+    "on_accent": {
+     "hex": "#0B110F",
+     "oklch": "oklch(17.0% 0.010 172.7)"
+    },
+    "contrast": {
+     "text_on_surface": 14.68,
+     "muted_on_bg": 8.29,
+     "accent_on_bg": 8.54,
+     "on_accent_on_accent": 8.54,
+     "border_strong_on_bg": 3.93
+    }
+   }
+  },
+  "newsprint": {
+   "material": "Newsprint and press red",
+   "light": {
+    "bg": {
+     "hex": "#F5F4F0",
+     "oklch": "oklch(96.7% 0.005 95.1)"
+    },
+    "surface": {
+     "hex": "#FFFFFF",
+     "oklch": "oklch(100.0% 0.000 0.0)"
+    },
+    "text": {
+     "hex": "#141414",
+     "oklch": "oklch(19.1% 0.000 0.0)"
+    },
+    "muted": {
+     "hex": "#65635D",
+     "oklch": "oklch(50.0% 0.010 91.6)"
+    },
+    "border": {
+     "hex": "#D9D7CB",
+     "oklch": "oklch(87.7% 0.016 99.0)"
+    },
+    "border_strong": {
+     "hex": "#88867F",
+     "oklch": "oklch(62.0% 0.011 93.6)"
+    },
+    "accent": {
+     "hex": "#B3261E",
+     "oklch": "oklch(50.1% 0.178 28.7)"
+    },
+    "on_accent": {
+     "hex": "#FFFFFF",
+     "oklch": "oklch(100.0% 0.000 0.0)"
+    },
+    "contrast": {
+     "text_on_surface": 18.42,
+     "muted_on_bg": 5.46,
+     "accent_on_bg": 5.94,
+     "on_accent_on_accent": 6.54,
+     "border_strong_on_bg": 3.31
+    }
+   },
+   "dark": {
+    "bg": {
+     "hex": "#150D0C",
+     "oklch": "oklch(17.0% 0.014 26.8)"
+    },
+    "surface": {
+     "hex": "#201715",
+     "oklch": "oklch(21.5% 0.015 32.7)"
+    },
+    "text": {
+     "hex": "#F2E9E7",
+     "oklch": "oklch(94.1% 0.010 32.5)"
+    },
+    "muted": {
+     "hex": "#B4A8A6",
+     "oklch": "oklch(74.1% 0.014 28.9)"
+    },
+    "border": {
+     "hex": "#372A28",
+     "oklch": "oklch(29.9% 0.020 28.4)"
+    },
+    "border_strong": {
+     "hex": "#7E6D6A",
+     "oklch": "oklch(55.0% 0.022 29.7)"
+    },
+    "accent": {
+     "hex": "#FC8172",
+     "oklch": "oklch(73.9% 0.153 28.5)"
+    },
+    "on_accent": {
+     "hex": "#150D0C",
+     "oklch": "oklch(17.0% 0.014 26.8)"
+    },
+    "contrast": {
+     "text_on_surface": 14.72,
+     "muted_on_bg": 8.31,
+     "accent_on_bg": 7.78,
+     "on_accent_on_accent": 7.78,
+     "border_strong_on_bg": 3.91
+    }
+   }
+  },
+  "blueprint": {
+   "material": "Blueprint cyanotype",
+   "light": {
+    "bg": {
+     "hex": "#F2F5F9",
+     "oklch": "oklch(96.9% 0.006 255.5)"
+    },
+    "surface": {
+     "hex": "#FFFFFF",
+     "oklch": "oklch(100.0% 0.000 0.0)"
+    },
+    "text": {
+     "hex": "#0F1A2A",
+     "oklch": "oklch(21.6% 0.036 257.7)"
+    },
+    "muted": {
+     "hex": "#596475",
+     "oklch": "oklch(50.0% 0.030 259.0)"
+    },
+    "border": {
+     "hex": "#D0D8E2",
+     "oklch": "oklch(87.9% 0.016 253.9)"
+    },
+    "border_strong": {
+     "hex": "#7B8799",
+     "oklch": "oklch(62.0% 0.031 258.4)"
+    },
+    "accent": {
+     "hex": "#1B4F9C",
+     "oklch": "oklch(43.9% 0.137 258.7)"
+    },
+    "on_accent": {
+     "hex": "#FFFFFF",
+     "oklch": "oklch(100.0% 0.000 0.0)"
+    },
+    "contrast": {
+     "text_on_surface": 17.48,
+     "muted_on_bg": 5.48,
+     "accent_on_bg": 7.26,
+     "on_accent_on_accent": 7.94,
+     "border_strong_on_bg": 3.33
+    }
+   },
+   "dark": {
+    "bg": {
+     "hex": "#0C1016",
+     "oklch": "oklch(17.2% 0.014 258.4)"
+    },
+    "surface": {
+     "hex": "#151A21",
+     "oklch": "oklch(21.6% 0.016 256.8)"
+    },
+    "text": {
+     "hex": "#E8EBF1",
+     "oklch": "oklch(94.0% 0.009 264.5)"
+    },
+    "muted": {
+     "hex": "#A7ABB2",
+     "oklch": "oklch(74.0% 0.011 261.8)"
+    },
+    "border": {
+     "hex": "#292E36",
+     "oklch": "oklch(30.0% 0.016 259.8)"
+    },
+    "border_strong": {
+     "hex": "#6C727B",
+     "oklch": "oklch(55.0% 0.016 258.4)"
+    },
+    "accent": {
+     "hex": "#77ACFC",
+     "oklch": "oklch(74.1% 0.130 258.4)"
+    },
+    "on_accent": {
+     "hex": "#0C1016",
+     "oklch": "oklch(17.2% 0.014 258.4)"
+    },
+    "contrast": {
+     "text_on_surface": 14.63,
+     "muted_on_bg": 8.27,
+     "accent_on_bg": 8.25,
+     "on_accent_on_accent": 8.25,
+     "border_strong_on_bg": 3.93
+    }
+   }
+  },
+  "lab-neutral": {
+   "material": "Lab bench neutral and instrument blue",
+   "light": {
+    "bg": {
+     "hex": "#F7F8F9",
+     "oklch": "oklch(97.9% 0.002 0.0)"
+    },
+    "surface": {
+     "hex": "#FFFFFF",
+     "oklch": "oklch(100.0% 0.000 0.0)"
+    },
+    "text": {
+     "hex": "#14171A",
+     "oklch": "oklch(20.3% 0.008 248.2)"
+    },
+    "muted": {
+     "hex": "#5C646D",
+     "oklch": "oklch(49.9% 0.017 251.3)"
+    },
+    "border": {
+     "hex": "#D4DBE2",
+     "oklch": "oklch(88.8% 0.012 248.0)"
+    },
+    "border_strong": {
+     "hex": "#7E8791",
+     "oklch": "oklch(61.9% 0.018 250.9)"
+    },
+    "accent": {
+     "hex": "#2F5596",
+     "oklch": "oklch(45.6% 0.115 260.4)"
+    },
+    "on_accent": {
+     "hex": "#FFFFFF",
+     "oklch": "oklch(100.0% 0.000 0.0)"
+    },
+    "contrast": {
+     "text_on_surface": 17.99,
+     "muted_on_bg": 5.64,
+     "accent_on_bg": 6.9,
+     "on_accent_on_accent": 7.34,
+     "border_strong_on_bg": 3.43
+    }
+   },
+   "dark": {
+    "bg": {
+     "hex": "#0C1016",
+     "oklch": "oklch(17.2% 0.014 258.4)"
+    },
+    "surface": {
+     "hex": "#151A21",
+     "oklch": "oklch(21.6% 0.016 256.8)"
+    },
+    "text": {
+     "hex": "#E8EBF0",
+     "oklch": "oklch(93.9% 0.007 260.7)"
+    },
+    "muted": {
+     "hex": "#A7ABB1",
+     "oklch": "oklch(74.0% 0.010 258.3)"
+    },
+    "border": {
+     "hex": "#2A2E35",
+     "oklch": "oklch(30.0% 0.014 261.7)"
+    },
+    "border_strong": {
+     "hex": "#6D727A",
+     "oklch": "oklch(55.0% 0.014 259.8)"
+    },
+    "accent": {
+     "hex": "#80ABF3",
+     "oklch": "oklch(73.9% 0.115 260.4)"
+    },
+    "on_accent": {
+     "hex": "#0C1016",
+     "oklch": "oklch(17.2% 0.014 258.4)"
+    },
+    "contrast": {
+     "text_on_surface": 14.62,
+     "muted_on_bg": 8.27,
+     "accent_on_bg": 8.21,
+     "on_accent_on_accent": 8.21,
+     "border_strong_on_bg": 3.94
+    }
+   }
+  },
+  "civic-stone": {
+   "material": "Civic limestone and flag blue",
+   "light": {
+    "bg": {
+     "hex": "#F4F4F2",
+     "oklch": "oklch(96.7% 0.003 106.4)"
+    },
+    "surface": {
+     "hex": "#FFFFFF",
+     "oklch": "oklch(100.0% 0.000 0.0)"
+    },
+    "text": {
+     "hex": "#1A1C1E",
+     "oklch": "oklch(22.5% 0.005 248.0)"
+    },
+    "muted": {
+     "hex": "#5D646C",
+     "oklch": "oklch(50.0% 0.015 251.7)"
+    },
+    "border": {
+     "hex": "#D7D7CE",
+     "oklch": "oklch(87.7% 0.012 106.6)"
+    },
+    "border_strong": {
+     "hex": "#7F878F",
+     "oklch": "oklch(61.9% 0.015 248.1)"
+    },
+    "accent": {
+     "hex": "#1F5F8B",
+     "oklch": "oklch(46.7% 0.096 243.1)"
+    },
+    "on_accent": {
+     "hex": "#FFFFFF",
+     "oklch": "oklch(100.0% 0.000 0.0)"
+    },
+    "contrast": {
+     "text_on_surface": 17.09,
+     "muted_on_bg": 5.44,
+     "accent_on_bg": 6.22,
+     "on_accent_on_accent": 6.84,
+     "border_strong_on_bg": 3.31
+    }
+   },
+   "dark": {
+    "bg": {
+     "hex": "#0B1014",
+     "oklch": "oklch(17.0% 0.012 242.5)"
+    },
+    "surface": {
+     "hex": "#141A1F",
+     "oklch": "oklch(21.4% 0.013 243.6)"
+    },
+    "text": {
+     "hex": "#E8ECEF",
+     "oklch": "oklch(94.1% 0.006 239.8)"
+    },
+    "muted": {
+     "hex": "#A7ABAF",
+     "oklch": "oklch(73.9% 0.007 247.9)"
+    },
+    "border": {
+     "hex": "#292F33",
+     "oklch": "oklch(30.1% 0.011 237.0)"
+    },
+    "border_strong": {
+     "hex": "#6C7278",
+     "oklch": "oklch(54.9% 0.012 248.0)"
+    },
+    "accent": {
+     "hex": "#74B2E3",
+     "oklch": "oklch(74.0% 0.096 243.4)"
+    },
+    "on_accent": {
+     "hex": "#0B1014",
+     "oklch": "oklch(17.0% 0.012 242.5)"
+    },
+    "contrast": {
+     "text_on_surface": 14.76,
+     "muted_on_bg": 8.27,
+     "accent_on_bg": 8.39,
+     "on_accent_on_accent": 8.39,
+     "border_strong_on_bg": 3.93
+    }
+   }
+  },
+  "warm-felt": {
+   "material": "Warm felt and hand-painted signs",
+   "light": {
+    "bg": {
+     "hex": "#FAF5EF",
+     "oklch": "oklch(97.2% 0.010 72.7)"
+    },
+    "surface": {
+     "hex": "#FFFFFF",
+     "oklch": "oklch(100.0% 0.000 0.0)"
+    },
+    "text": {
+     "hex": "#231B14",
+     "oklch": "oklch(22.9% 0.018 62.9)"
+    },
+    "muted": {
+     "hex": "#6F6053",
+     "oklch": "oklch(50.0% 0.028 63.0)"
+    },
+    "border": {
+     "hex": "#E0D7CB",
+     "oklch": "oklch(88.3% 0.019 75.3)"
+    },
+    "border_strong": {
+     "hex": "#938375",
+     "oklch": "oklch(62.0% 0.028 63.5)"
+    },
+    "accent": {
+     "hex": "#B0482B",
+     "oklch": "oklch(53.5% 0.143 36.3)"
+    },
+    "on_accent": {
+     "hex": "#FFFFFF",
+     "oklch": "oklch(100.0% 0.000 0.0)"
+    },
+    "contrast": {
+     "text_on_surface": 16.96,
+     "muted_on_bg": 5.58,
+     "accent_on_bg": 5.09,
+     "on_accent_on_accent": 5.51,
+     "border_strong_on_bg": 3.37
+    }
+   },
+   "dark": {
+    "bg": {
+     "hex": "#150D0B",
+     "oklch": "oklch(16.9% 0.015 34.5)"
+    },
+    "surface": {
+     "hex": "#201714",
+     "oklch": "oklch(21.5% 0.016 39.2)"
+    },
+    "text": {
+     "hex": "#F1E9E7",
+     "oklch": "oklch(94.0% 0.009 34.3)"
+    },
+    "muted": {
+     "hex": "#B2A8A6",
+     "oklch": "oklch(73.9% 0.012 31.1)"
+    },
+    "border": {
+     "hex": "#362B28",
+     "oklch": "oklch(30.0% 0.017 35.7)"
+    },
+    "border_strong": {
+     "hex": "#7B6E6B",
+     "oklch": "oklch(54.9% 0.017 33.1)"
+    },
+    "accent": {
+     "hex": "#F68769",
+     "oklch": "oklch(73.9% 0.143 36.1)"
+    },
+    "on_accent": {
+     "hex": "#150D0B",
+     "oklch": "oklch(16.9% 0.015 34.5)"
+    },
+    "contrast": {
+     "text_on_surface": 14.7,
+     "muted_on_bg": 8.27,
+     "accent_on_bg": 7.85,
+     "on_accent_on_accent": 7.85,
+     "border_strong_on_bg": 3.92
+    }
+   }
+  },
+  "console-green": {
+   "material": "Console plastic and power-LED green",
+   "light": {
+    "bg": {
+     "hex": "#F4F5F7",
+     "oklch": "oklch(97.0% 0.003 264.5)"
+    },
+    "surface": {
+     "hex": "#FFFFFF",
+     "oklch": "oklch(100.0% 0.000 0.0)"
+    },
+    "text": {
+     "hex": "#12141A",
+     "oklch": "oklch(19.2% 0.013 270.7)"
+    },
+    "muted": {
+     "hex": "#5E6371",
+     "oklch": "oklch(50.0% 0.023 269.9)"
+    },
+    "border": {
+     "hex": "#D3D8E0",
+     "oklch": "oklch(88.1% 0.012 259.8)"
+    },
+    "border_strong": {
+     "hex": "#818694",
+     "oklch": "oklch(62.1% 0.022 270.1)"
+    },
+    "accent": {
+     "hex": "#0F7A43",
+     "oklch": "oklch(51.0% 0.125 153.7)"
+    },
+    "on_accent": {
+     "hex": "#FFFFFF",
+     "oklch": "oklch(100.0% 0.000 0.0)"
+    },
+    "contrast": {
+     "text_on_surface": 18.41,
+     "muted_on_bg": 5.5,
+     "accent_on_bg": 4.95,
+     "on_accent_on_accent": 5.41,
+     "border_strong_on_bg": 3.34
+    }
+   },
+   "dark": {
+    "bg": {
+     "hex": "#0B110D",
+     "oklch": "oklch(17.0% 0.013 155.7)"
+    },
+    "surface": {
+     "hex": "#141C16",
+     "oklch": "oklch(21.6% 0.017 152.5)"
+    },
+    "text": {
+     "hex": "#E8EDE9",
+     "oklch": "oklch(94.1% 0.008 151.9)"
+    },
+    "muted": {
+     "hex": "#A6ADA8",
+     "oklch": "oklch(74.1% 0.011 155.0)"
+    },
+    "border": {
+     "hex": "#28302A",
+     "oklch": "oklch(29.9% 0.015 153.0)"
+    },
+    "border_strong": {
+     "hex": "#6B746E",
+     "oklch": "oklch(54.9% 0.014 156.7)"
+    },
+    "accent": {
+     "hex": "#65C286",
+     "oklch": "oklch(74.1% 0.125 153.8)"
+    },
+    "on_accent": {
+     "hex": "#0B110D",
+     "oklch": "oklch(17.0% 0.013 155.7)"
+    },
+    "contrast": {
+     "text_on_surface": 14.68,
+     "muted_on_bg": 8.33,
+     "accent_on_bg": 8.74,
+     "on_accent_on_accent": 8.74,
+     "border_strong_on_bg": 3.95
+    }
+   }
+  },
+  "ivory-silk": {
+   "material": "Ivory silk and copper foil",
+   "light": {
+    "bg": {
+     "hex": "#FBF8F3",
+     "oklch": "oklch(98.0% 0.007 80.7)"
+    },
+    "surface": {
+     "hex": "#FFFFFF",
+     "oklch": "oklch(100.0% 0.000 0.0)"
+    },
+    "text": {
+     "hex": "#251F1A",
+     "oklch": "oklch(24.4% 0.013 62.0)"
+    },
+    "muted": {
+     "hex": "#6D6156",
+     "oklch": "oklch(50.1% 0.023 64.8)"
+    },
+    "border": {
+     "hex": "#E1DACE",
+     "oklch": "oklch(89.1% 0.018 81.3)"
+    },
+    "border_strong": {
+     "hex": "#918378",
+     "oklch": "oklch(61.9% 0.024 60.5)"
+    },
+    "accent": {
+     "hex": "#8E5B3E",
+     "oklch": "oklch(52.1% 0.080 49.9)"
+    },
+    "on_accent": {
+     "hex": "#FFFFFF",
+     "oklch": "oklch(100.0% 0.000 0.0)"
+    },
+    "contrast": {
+     "text_on_surface": 16.28,
+     "muted_on_bg": 5.67,
+     "accent_on_bg": 5.33,
+     "on_accent_on_accent": 5.65,
+     "border_strong_on_bg": 3.46
+    }
+   },
+   "dark": {
+    "bg": {
+     "hex": "#130E0C",
+     "oklch": "oklch(16.9% 0.010 43.0)"
+    },
+    "surface": {
+     "hex": "#1E1815",
+     "oklch": "oklch(21.5% 0.011 48.2)"
+    },
+    "text": {
+     "hex": "#EEEAE8",
+     "oklch": "oklch(94.0% 0.005 48.7)"
+    },
+    "muted": {
+     "hex": "#AEAAA7",
+     "oklch": "oklch(74.0% 0.006 59.6)"
+    },
+    "border": {
+     "hex": "#322D2A",
+     "oklch": "oklch(30.1% 0.009 53.1)"
+    },
+    "border_strong": {
+     "hex": "#76706D",
+     "oklch": "oklch(55.0% 0.009 48.6)"
+    },
+    "accent": {
+     "hex": "#D49C7E",
+     "oklch": "oklch(73.9% 0.079 49.3)"
+    },
+    "on_accent": {
+     "hex": "#130E0C",
+     "oklch": "oklch(16.9% 0.010 43.0)"
+    },
+    "contrast": {
+     "text_on_surface": 14.68,
+     "muted_on_bg": 8.31,
+     "accent_on_bg": 8.08,
+     "on_accent_on_accent": 8.08,
+     "border_strong_on_bg": 3.93
+    }
+   }
+  },
+  "rust-iron": {
+   "material": "Rusted iron and machine grease",
+   "light": {
+    "bg": {
+     "hex": "#F4F2EF",
+     "oklch": "oklch(96.2% 0.005 78.3)"
+    },
+    "surface": {
+     "hex": "#FFFFFF",
+     "oklch": "oklch(100.0% 0.000 0.0)"
+    },
+    "text": {
+     "hex": "#1B1815",
+     "oklch": "oklch(21.1% 0.007 67.4)"
+    },
+    "muted": {
+     "hex": "#6A6259",
+     "oklch": "oklch(50.1% 0.017 70.7)"
+    },
+    "border": {
+     "hex": "#DAD4CA",
+     "oklch": "oklch(87.2% 0.015 80.7)"
+    },
+    "border_strong": {
+     "hex": "#8E847B",
+     "oklch": "oklch(62.0% 0.018 64.5)"
+    },
+    "accent": {
+     "hex": "#9A3412",
+     "oklch": "oklch(47.0% 0.143 37.3)"
+    },
+    "on_accent": {
+     "hex": "#FFFFFF",
+     "oklch": "oklch(100.0% 0.000 0.0)"
+    },
+    "contrast": {
+     "text_on_surface": 17.68,
+     "muted_on_bg": 5.36,
+     "accent_on_bg": 6.54,
+     "on_accent_on_accent": 7.31,
+     "border_strong_on_bg": 3.28
+    }
+   },
+   "dark": {
+    "bg": {
+     "hex": "#150D0B",
+     "oklch": "oklch(16.9% 0.015 34.5)"
+    },
+    "surface": {
+     "hex": "#201714",
+     "oklch": "oklch(21.5% 0.016 39.2)"
+    },
+    "text": {
+     "hex": "#F1E9E7",
+     "oklch": "oklch(94.0% 0.009 34.3)"
+    },
+    "muted": {
+     "hex": "#B2A8A6",
+     "oklch": "oklch(73.9% 0.012 31.1)"
+    },
+    "border": {
+     "hex": "#362B28",
+     "oklch": "oklch(30.0% 0.017 35.7)"
+    },
+    "border_strong": {
+     "hex": "#7B6E6A",
+     "oklch": "oklch(54.9% 0.018 37.8)"
+    },
+    "accent": {
+     "hex": "#F68867",
+     "oklch": "oklch(74.0% 0.142 37.5)"
+    },
+    "on_accent": {
+     "hex": "#150D0B",
+     "oklch": "oklch(16.9% 0.015 34.5)"
+    },
+    "contrast": {
+     "text_on_surface": 14.7,
+     "muted_on_bg": 8.27,
+     "accent_on_bg": 7.89,
+     "on_accent_on_accent": 7.89,
+     "border_strong_on_bg": 3.91
+    }
+   }
+  }
+ },
+ "fonts": {
+  "editorial": {
+   "display": "Fraunces",
+   "body": "Source Serif 4",
+   "mono": "JetBrains Mono",
+   "ios_design": "serif",
+   "use": "Literary, high-contrast headlines",
+   "google_fonts": "https://fonts.google.com/?query=Fraunces+Source%20Serif%204"
+  },
+  "newsroom": {
+   "display": "Newsreader",
+   "body": "Public Sans",
+   "mono": "Roboto Mono",
+   "ios_design": "serif",
+   "use": "Credible news and reports",
+   "google_fonts": "https://fonts.google.com/?query=Newsreader+Public%20Sans"
+  },
+  "bookish": {
+   "display": "Literata",
+   "body": "Literata",
+   "mono": "Roboto Mono",
+   "ios_design": "serif",
+   "use": "Long-form reading",
+   "google_fonts": "https://fonts.google.com/?query=Literata"
+  },
+  "couture": {
+   "display": "Cormorant",
+   "body": "Mulish",
+   "mono": "Roboto Mono",
+   "ios_design": "serif",
+   "use": "Luxury and fashion",
+   "google_fonts": "https://fonts.google.com/?query=Cormorant+Mulish"
+  },
+  "precise-tech": {
+   "display": "Space Grotesk",
+   "body": "Inter",
+   "mono": "JetBrains Mono",
+   "ios_design": "default",
+   "use": "Technical products",
+   "google_fonts": "https://fonts.google.com/?query=Inter+Space%20Grotesk"
+  },
+  "developer": {
+   "display": "Geist",
+   "body": "Geist",
+   "mono": "Geist Mono",
+   "ios_design": "default",
+   "use": "Developer tools, code-adjacent UI",
+   "google_fonts": "https://fonts.google.com/?query=Geist"
+  },
+  "friendly-product": {
+   "display": "Bricolage Grotesque",
+   "body": "Figtree",
+   "mono": "Roboto Mono",
+   "ios_design": "default",
+   "use": "Approachable consumer apps",
+   "google_fonts": "https://fonts.google.com/?query=Bricolage%20Grotesque+Figtree"
+  },
+  "trust-finance": {
+   "display": "Schibsted Grotesk",
+   "body": "Public Sans",
+   "mono": "Roboto Mono",
+   "ios_design": "default",
+   "use": "Money and trust",
+   "google_fonts": "https://fonts.google.com/?query=Public%20Sans+Schibsted%20Grotesk"
+  },
+  "clinical": {
+   "display": "Atkinson Hyperlegible Next",
+   "body": "Atkinson Hyperlegible Next",
+   "mono": "Roboto Mono",
+   "ios_design": "default",
+   "use": "Maximum legibility for health and public services",
+   "google_fonts": "https://fonts.google.com/?query=Atkinson%20Hyperlegible%20Next"
+  },
+  "geometric": {
+   "display": "Sora",
+   "body": "Manrope",
+   "mono": "JetBrains Mono",
+   "ios_design": "default",
+   "use": "Modern, clean geometry",
+   "google_fonts": "https://fonts.google.com/?query=Manrope+Sora"
+  },
+  "hospitality": {
+   "display": "Playfair Display",
+   "body": "Work Sans",
+   "mono": "Roboto Mono",
+   "ios_design": "serif",
+   "use": "Warm, premium hospitality",
+   "google_fonts": "https://fonts.google.com/?query=Playfair%20Display+Work%20Sans"
+  },
+  "playful": {
+   "display": "Fredoka",
+   "body": "Nunito",
+   "mono": "Roboto Mono",
+   "ios_design": "rounded",
+   "use": "Kids and casual apps",
+   "google_fonts": "https://fonts.google.com/?query=Fredoka+Nunito"
+  },
+  "industrial": {
+   "display": "Archivo",
+   "body": "Archivo",
+   "mono": "Roboto Mono",
+   "ios_design": "default",
+   "use": "Sturdy, utilitarian",
+   "google_fonts": "https://fonts.google.com/?query=Archivo"
+  },
+  "athletic": {
+   "display": "Saira",
+   "body": "Rubik",
+   "mono": "Roboto Mono",
+   "ios_design": "default",
+   "use": "Sports and energy",
+   "google_fonts": "https://fonts.google.com/?query=Rubik+Saira"
+  },
+  "civic": {
+   "display": "Public Sans",
+   "body": "Public Sans",
+   "mono": "Roboto Mono",
+   "ios_design": "default",
+   "use": "Government and public sector",
+   "google_fonts": "https://fonts.google.com/?query=Public%20Sans"
+  },
+  "literary": {
+   "display": "EB Garamond",
+   "body": "Karla",
+   "mono": "Roboto Mono",
+   "ios_design": "serif",
+   "use": "Culture, books, museums",
+   "google_fonts": "https://fonts.google.com/?query=EB%20Garamond+Karla"
+  },
+  "slab": {
+   "display": "Bitter",
+   "body": "Libre Franklin",
+   "mono": "Roboto Mono",
+   "ios_design": "serif",
+   "use": "Practical and sturdy",
+   "google_fonts": "https://fonts.google.com/?query=Bitter+Libre%20Franklin"
+  },
+  "data-dense": {
+   "display": "Inter Tight",
+   "body": "Inter",
+   "mono": "Roboto Mono",
+   "ios_design": "default",
+   "use": "Dashboards and tables",
+   "google_fonts": "https://fonts.google.com/?query=Inter+Inter%20Tight"
+  },
+  "expressive": {
+   "display": "Unbounded",
+   "body": "Onest",
+   "mono": "JetBrains Mono",
+   "ios_design": "default",
+   "use": "Bold launches and media",
+   "google_fonts": "https://fonts.google.com/?query=Onest+Unbounded"
+  },
+  "learning": {
+   "display": "Lexend",
+   "body": "Lexend",
+   "mono": "Roboto Mono",
+   "ios_design": "default",
+   "use": "Education and reading support",
+   "google_fonts": "https://fonts.google.com/?query=Lexend"
+  },
+  "calm": {
+   "display": "Hanken Grotesk",
+   "body": "Hanken Grotesk",
+   "mono": "Roboto Mono",
+   "ios_design": "default",
+   "use": "Calm wellness and care",
+   "google_fonts": "https://fonts.google.com/?query=Hanken%20Grotesk"
+  },
+  "crafted": {
+   "display": "Vollkorn",
+   "body": "Albert Sans",
+   "mono": "Roboto Mono",
+   "ios_design": "serif",
+   "use": "Craft, food and makers",
+   "google_fonts": "https://fonts.google.com/?query=Albert%20Sans+Vollkorn"
+  }
+ },
+ "radius": {
+  "crisp": {
+   "sm": 2,
+   "md": 4,
+   "lg": 6,
+   "xl": 10,
+   "note": "precise, technical, data-dense"
+  },
+  "standard": {
+   "sm": 4,
+   "md": 8,
+   "lg": 12,
+   "xl": 16,
+   "note": "neutral product default"
+  },
+  "soft": {
+   "sm": 8,
+   "md": 12,
+   "lg": 18,
+   "xl": 24,
+   "note": "friendly consumer surfaces"
+  },
+  "round": {
+   "sm": 12,
+   "md": 20,
+   "lg": 28,
+   "xl": 999,
+   "note": "playful, pill-shaped controls"
+  }
+ },
+ "motion": {
+  "instant": {
+   "easing": "cubic-bezier(0.4, 0, 0.2, 1)",
+   "fast_ms": 80,
+   "base_ms": 140,
+   "slow_ms": 200,
+   "swiftui": ".snappy",
+   "compose": "MotionScheme.standard()",
+   "note": "utility: never make people wait"
+  },
+  "precise": {
+   "easing": "cubic-bezier(0.2, 0, 0, 1)",
+   "fast_ms": 120,
+   "base_ms": 200,
+   "slow_ms": 300,
+   "swiftui": ".snappy",
+   "compose": "MotionScheme.standard()",
+   "note": "crisp product UI"
+  },
+  "calm": {
+   "easing": "cubic-bezier(0.25, 0.1, 0.25, 1)",
+   "fast_ms": 200,
+   "base_ms": 300,
+   "slow_ms": 450,
+   "swiftui": ".smooth",
+   "compose": "MotionScheme.standard()",
+   "note": "health, finance, trust"
+  },
+  "editorial": {
+   "easing": "cubic-bezier(0.16, 1, 0.3, 1)",
+   "fast_ms": 250,
+   "base_ms": 400,
+   "slow_ms": 700,
+   "swiftui": ".smooth(duration: 0.5)",
+   "compose": "MotionScheme.expressive()",
+   "note": "long ease-out for reveals and page transitions"
+  },
+  "springy": {
+   "easing": "cubic-bezier(0.34, 1.56, 0.64, 1)",
+   "fast_ms": 180,
+   "base_ms": 260,
+   "slow_ms": 380,
+   "swiftui": ".bouncy",
+   "compose": "MotionScheme.expressive()",
+   "note": "slight overshoot; keep to small elements, disable with reduced motion"
+  }
+ },
+ "industries": {
+  "medical-imaging": {
+   "name": "Medical imaging & radiology",
+   "sector": "health",
+   "surface": "utility",
+   "palette": "surgical-teal",
+   "fonts": "clinical",
+   "radius": "crisp",
+   "motion": "instant",
+   "density": "compact",
+   "ergonomics": [
+    "dark viewing mode for images",
+    "keyboard shortcuts for window/level",
+    "never color-only status"
+   ],
+   "avoid": [
+    "decorative gradients near images",
+    "playful motion"
+   ]
+  },
+  "telehealth": {
+   "name": "Telehealth & virtual care",
+   "sector": "health",
+   "surface": "brand",
+   "palette": "mineral-spring",
+   "fonts": "clinical",
+   "radius": "soft",
+   "motion": "calm",
+   "density": "comfortable",
+   "ergonomics": [
+    "large tap targets",
+    "clear appointment status",
+    "plain-language copy"
+   ],
+   "avoid": [
+    "medical jargon in CTAs",
+    "aggressive urgency"
+   ]
+  },
+  "hospital-ops": {
+   "name": "Hospital operations",
+   "sector": "health",
+   "surface": "utility",
+   "palette": "surgical-teal",
+   "fonts": "data-dense",
+   "radius": "crisp",
+   "motion": "instant",
+   "density": "compact",
+   "ergonomics": [
+    "bed/queue boards readable at distance",
+    "status by icon + text"
+   ],
+   "avoid": [
+    "low-contrast muted text on dense tables"
+   ]
+  },
+  "pharmacy": {
+   "name": "Pharmacy & prescriptions",
+   "sector": "health",
+   "surface": "brand",
+   "palette": "surgical-teal",
+   "fonts": "clinical",
+   "radius": "standard",
+   "motion": "calm",
+   "density": "comfortable",
+   "ergonomics": [
+    "dosage text never truncated",
+    "refill reminders"
+   ],
+   "avoid": [
+    "promo banners competing with safety info"
+   ]
+  },
+  "mental-health": {
+   "name": "Mental health & therapy",
+   "sector": "health",
+   "surface": "brand",
+   "palette": "mineral-spring",
+   "fonts": "calm",
+   "radius": "soft",
+   "motion": "calm",
+   "density": "comfortable",
+   "ergonomics": [
+    "gentle pacing",
+    "easy exit and crisis link always visible"
+   ],
+   "avoid": [
+    "streaks or guilt-driven nudges"
+   ]
+  },
+  "fitness-tracking": {
+   "name": "Fitness tracking",
+   "sector": "health",
+   "surface": "brand",
+   "palette": "clay-court",
+   "fonts": "athletic",
+   "radius": "soft",
+   "motion": "springy",
+   "density": "comfortable",
+   "ergonomics": [
+    "glanceable metrics",
+    "one-hand reach on mobile"
+   ],
+   "avoid": [
+    "tiny numerals",
+    "walls of charts"
+   ]
+  },
+  "nutrition": {
+   "name": "Nutrition & meal planning",
+   "sector": "health",
+   "surface": "brand",
+   "palette": "olive-grove",
+   "fonts": "crafted",
+   "radius": "soft",
+   "motion": "calm",
+   "density": "comfortable",
+   "ergonomics": [
+    "scannable ingredient lists",
+    "portion visuals"
+   ],
+   "avoid": [
+    "diet-shaming copy"
+   ]
+  },
+  "dental-clinic": {
+   "name": "Dental clinic",
+   "sector": "health",
+   "surface": "brand",
+   "palette": "mineral-spring",
+   "fonts": "calm",
+   "radius": "soft",
+   "motion": "calm",
+   "density": "comfortable",
+   "ergonomics": [
+    "booking above the fold",
+    "insurance info easy to find"
+   ],
+   "avoid": [
+    "stock smiling-teeth hero images"
+   ]
+  },
+  "veterinary": {
+   "name": "Veterinary care",
+   "sector": "health",
+   "surface": "brand",
+   "palette": "sage-linen",
+   "fonts": "friendly-product",
+   "radius": "soft",
+   "motion": "calm",
+   "density": "comfortable",
+   "ergonomics": [
+    "pet profiles",
+    "emergency number prominent"
+   ],
+   "avoid": [
+    "cutesy copy in clinical moments"
+   ]
+  },
+  "biotech-research": {
+   "name": "Biotech research",
+   "sector": "science",
+   "surface": "brand",
+   "palette": "stain-eosin",
+   "fonts": "precise-tech",
+   "radius": "crisp",
+   "motion": "precise",
+   "density": "comfortable",
+   "ergonomics": [
+    "show data provenance",
+    "figures with units"
+   ],
+   "avoid": [
+    "sci-fi DNA helix clip art"
+   ]
+  },
+  "lab-informatics": {
+   "name": "Lab informatics (LIMS)",
+   "sector": "science",
+   "surface": "utility",
+   "palette": "lab-neutral",
+   "fonts": "data-dense",
+   "radius": "crisp",
+   "motion": "instant",
+   "density": "compact",
+   "ergonomics": [
+    "sample tables with frozen headers",
+    "barcode-first input"
+   ],
+   "avoid": [
+    "modal-heavy workflows"
+   ]
+  },
+  "clinical-trials": {
+   "name": "Clinical trials",
+   "sector": "science",
+   "surface": "utility",
+   "palette": "lab-neutral",
+   "fonts": "clinical",
+   "radius": "standard",
+   "motion": "calm",
+   "density": "compact",
+   "ergonomics": [
+    "audit trails visible",
+    "consent status clear"
+   ],
+   "avoid": [
+    "ambiguous date formats"
+   ]
+  },
+  "genomics": {
+   "name": "Genomics",
+   "sector": "science",
+   "surface": "utility",
+   "palette": "stain-eosin",
+   "fonts": "developer",
+   "radius": "crisp",
+   "motion": "precise",
+   "density": "compact",
+   "ergonomics": [
+    "monospace for sequences",
+    "zoomable tracks"
+   ],
+   "avoid": [
+    "rainbow color scales"
+   ]
+  },
+  "climate-science": {
+   "name": "Climate science",
+   "sector": "science",
+   "surface": "brand",
+   "palette": "glacier-ice",
+   "fonts": "newsroom",
+   "radius": "standard",
+   "motion": "editorial",
+   "density": "comfortable",
+   "ergonomics": [
+    "perceptually uniform color scales",
+    "cite sources"
+   ],
+   "avoid": [
+    "doom imagery as decoration"
+   ]
+  },
+  "astronomy": {
+   "name": "Astronomy & space",
+   "sector": "science",
+   "surface": "brand",
+   "palette": "harbor-navy",
+   "fonts": "precise-tech",
+   "radius": "standard",
+   "motion": "editorial",
+   "density": "comfortable",
+   "ergonomics": [
+    "dark mode first",
+    "red-light friendly accents"
+   ],
+   "avoid": [
+    "starfield backgrounds behind text"
+   ]
+  },
+  "retail-banking": {
+   "name": "Retail banking",
+   "sector": "finance",
+   "surface": "brand",
+   "palette": "sapphire-vault",
+   "fonts": "trust-finance",
+   "radius": "standard",
+   "motion": "calm",
+   "density": "comfortable",
+   "ergonomics": [
+    "balances first",
+    "confirmation for money movement"
+   ],
+   "avoid": [
+    "gamified confetti on payments"
+   ]
+  },
+  "fintech-payments": {
+   "name": "Payments & fintech",
+   "sector": "finance",
+   "surface": "brand",
+   "palette": "ledger-green",
+   "fonts": "trust-finance",
+   "radius": "standard",
+   "motion": "precise",
+   "density": "comfortable",
+   "ergonomics": [
+    "fees shown before confirm",
+    "receipts"
+   ],
+   "avoid": [
+    "dark patterns around cancellation"
+   ]
+  },
+  "trading-platform": {
+   "name": "Trading & brokerage",
+   "sector": "finance",
+   "surface": "utility",
+   "palette": "carbon-phosphor",
+   "fonts": "data-dense",
+   "radius": "crisp",
+   "motion": "instant",
+   "density": "compact",
+   "ergonomics": [
+    "tabular numerals",
+    "red/green plus arrows",
+    "latency indicators"
+   ],
+   "avoid": [
+    "animated price tickers without pause"
+   ]
+  },
+  "crypto-wallet": {
+   "name": "Crypto wallet",
+   "sector": "finance",
+   "surface": "brand",
+   "palette": "carbon-phosphor",
+   "fonts": "precise-tech",
+   "radius": "standard",
+   "motion": "precise",
+   "density": "comfortable",
+   "ergonomics": [
+    "address verification steps",
+    "network shown on every send"
+   ],
+   "avoid": [
+    "neon gradients",
+    "hype copy"
+   ]
+  },
+  "accounting": {
+   "name": "Accounting & bookkeeping",
+   "sector": "finance",
+   "surface": "utility",
+   "palette": "ledger-green",
+   "fonts": "data-dense",
+   "radius": "crisp",
+   "motion": "instant",
+   "density": "compact",
+   "ergonomics": [
+    "keyboard entry",
+    "reconciliation states"
+   ],
+   "avoid": [
+    "rounded totals hiding cents"
+   ]
+  },
+  "insurance": {
+   "name": "Insurance",
+   "sector": "finance",
+   "surface": "brand",
+   "palette": "harbor-navy",
+   "fonts": "trust-finance",
+   "radius": "standard",
+   "motion": "calm",
+   "density": "comfortable",
+   "ergonomics": [
+    "claim status timeline",
+    "plain-language coverage"
+   ],
+   "avoid": [
+    "fear-based hero copy"
+   ]
+  },
+  "wealth-management": {
+   "name": "Wealth management",
+   "sector": "finance",
+   "surface": "brand",
+   "palette": "marble-gold",
+   "fonts": "couture",
+   "radius": "standard",
+   "motion": "calm",
+   "density": "comfortable",
+   "ergonomics": [
+    "quiet luxury",
+    "performance with benchmark"
+   ],
+   "avoid": [
+    "flashy charts without context"
+   ]
+  },
+  "payroll-hr": {
+   "name": "Payroll & HR",
+   "sector": "finance",
+   "surface": "utility",
+   "palette": "civic-stone",
+   "fonts": "data-dense",
+   "radius": "standard",
+   "motion": "instant",
+   "density": "compact",
+   "ergonomics": [
+    "bulk actions",
+    "pay-run review step"
+   ],
+   "avoid": [
+    "ambiguous approval states"
+   ]
+  },
+  "expense-management": {
+   "name": "Expense management",
+   "sector": "finance",
+   "surface": "utility",
+   "palette": "ledger-green",
+   "fonts": "friendly-product",
+   "radius": "standard",
+   "motion": "instant",
+   "density": "compact",
+   "ergonomics": [
+    "receipt capture first",
+    "policy hints inline"
+   ],
+   "avoid": [
+    "multi-page forms for one receipt"
+   ]
+  },
+  "tax-filing": {
+   "name": "Tax filing",
+   "sector": "finance",
+   "surface": "brand",
+   "palette": "civic-stone",
+   "fonts": "trust-finance",
+   "radius": "standard",
+   "motion": "calm",
+   "density": "comfortable",
+   "ergonomics": [
+    "progress through sections",
+    "save and resume"
+   ],
+   "avoid": [
+    "jargon without explanations"
+   ]
+  },
+  "developer-tools": {
+   "name": "Developer tools",
+   "sector": "software",
+   "surface": "utility",
+   "palette": "carbon-phosphor",
+   "fonts": "developer",
+   "radius": "crisp",
+   "motion": "instant",
+   "density": "compact",
+   "ergonomics": [
+    "command palette",
+    "copyable code blocks",
+    "dark mode"
+   ],
+   "avoid": [
+    "marketing fluff inside the product"
+   ]
+  },
+  "devops-observability": {
+   "name": "DevOps & observability",
+   "sector": "software",
+   "surface": "utility",
+   "palette": "granite-steel",
+   "fonts": "developer",
+   "radius": "crisp",
+   "motion": "instant",
+   "density": "compact",
+   "ergonomics": [
+    "time-range controls",
+    "incident severity colors with labels"
+   ],
+   "avoid": [
+    "auto-refresh that steals focus"
+   ]
+  },
+  "api-platform": {
+   "name": "API platform",
+   "sector": "software",
+   "surface": "brand",
+   "palette": "carbon-phosphor",
+   "fonts": "developer",
+   "radius": "crisp",
+   "motion": "precise",
+   "density": "comfortable",
+   "ergonomics": [
+    "runnable examples",
+    "versioned docs"
+   ],
+   "avoid": [
+    "screenshot-only docs"
+   ]
+  },
+  "analytics-dashboard": {
+   "name": "Analytics dashboard",
+   "sector": "software",
+   "surface": "utility",
+   "palette": "lab-neutral",
+   "fonts": "data-dense",
+   "radius": "standard",
+   "motion": "instant",
+   "density": "compact",
+   "ergonomics": [
+    "filters persist",
+    "export",
+    "empty states explain next step"
+   ],
+   "avoid": [
+    "3D charts",
+    "pie charts with many slices"
+   ]
+  },
+  "data-platform": {
+   "name": "Data platform & BI",
+   "sector": "software",
+   "surface": "utility",
+   "palette": "blueprint",
+   "fonts": "data-dense",
+   "radius": "crisp",
+   "motion": "instant",
+   "density": "compact",
+   "ergonomics": [
+    "query history",
+    "schema browser"
+   ],
+   "avoid": [
+    "hidden truncation of results"
+   ]
+  },
+  "ai-ml-platform": {
+   "name": "AI / ML platform",
+   "sector": "software",
+   "surface": "utility",
+   "palette": "granite-steel",
+   "fonts": "precise-tech",
+   "radius": "standard",
+   "motion": "precise",
+   "density": "compact",
+   "ergonomics": [
+    "experiment comparison tables",
+    "run status"
+   ],
+   "avoid": [
+    "glowing brain imagery",
+    "purple gradients"
+   ]
+  },
+  "cybersecurity": {
+   "name": "Cybersecurity",
+   "sector": "software",
+   "surface": "utility",
+   "palette": "granite-steel",
+   "fonts": "developer",
+   "radius": "crisp",
+   "motion": "instant",
+   "density": "compact",
+   "ergonomics": [
+    "severity triage",
+    "evidence links"
+   ],
+   "avoid": [
+    "hacker-movie green on black"
+   ]
+  },
+  "project-management": {
+   "name": "Project management",
+   "sector": "software",
+   "surface": "utility",
+   "palette": "lab-neutral",
+   "fonts": "friendly-product",
+   "radius": "standard",
+   "motion": "precise",
+   "density": "compact",
+   "ergonomics": [
+    "keyboard shortcuts",
+    "bulk edit",
+    "clear ownership"
+   ],
+   "avoid": [
+    "notification overload"
+   ]
+  },
+  "crm": {
+   "name": "CRM & sales",
+   "sector": "software",
+   "surface": "utility",
+   "palette": "harbor-navy",
+   "fonts": "data-dense",
+   "radius": "standard",
+   "motion": "instant",
+   "density": "compact",
+   "ergonomics": [
+    "pipeline board plus table view",
+    "quick log"
+   ],
+   "avoid": [
+    "vanity metrics on home"
+   ]
+  },
+  "customer-support": {
+   "name": "Customer support desk",
+   "sector": "software",
+   "surface": "utility",
+   "palette": "mineral-spring",
+   "fonts": "friendly-product",
+   "radius": "standard",
+   "motion": "instant",
+   "density": "compact",
+   "ergonomics": [
+    "SLA timers",
+    "macros",
+    "customer context side panel"
+   ],
+   "avoid": [
+    "hiding the reply box below the fold"
+   ]
+  },
+  "design-tools": {
+   "name": "Design & creative tools",
+   "sector": "software",
+   "surface": "utility",
+   "palette": "lab-neutral",
+   "fonts": "precise-tech",
+   "radius": "standard",
+   "motion": "precise",
+   "density": "compact",
+   "ergonomics": [
+    "canvas first",
+    "panels collapsible"
+   ],
+   "avoid": [
+    "chrome that competes with the canvas"
+   ]
+  },
+  "no-code": {
+   "name": "No-code builder",
+   "sector": "software",
+   "surface": "brand",
+   "palette": "porcelain-cobalt",
+   "fonts": "friendly-product",
+   "radius": "soft",
+   "motion": "springy",
+   "density": "comfortable",
+   "ergonomics": [
+    "templates to start",
+    "undo everywhere"
+   ],
+   "avoid": [
+    "blank canvas with no guidance"
+   ]
+  },
+  "saas-marketing": {
+   "name": "B2B SaaS marketing site",
+   "sector": "software",
+   "surface": "brand",
+   "palette": "graphite-brass",
+   "fonts": "precise-tech",
+   "radius": "standard",
+   "motion": "editorial",
+   "density": "comfortable",
+   "ergonomics": [
+    "real product screenshots",
+    "pricing transparency"
+   ],
+   "avoid": [
+    "fake logos and invented metrics"
+   ]
+  },
+  "open-source-project": {
+   "name": "Open-source project site",
+   "sector": "software",
+   "surface": "brand",
+   "palette": "carbon-phosphor",
+   "fonts": "developer",
+   "radius": "crisp",
+   "motion": "precise",
+   "density": "comfortable",
+   "ergonomics": [
+    "install command above the fold",
+    "link to repo"
+   ],
+   "avoid": [
+    "enterprise sales language"
+   ]
+  },
+  "it-admin": {
+   "name": "IT admin console",
+   "sector": "software",
+   "surface": "utility",
+   "palette": "civic-stone",
+   "fonts": "data-dense",
+   "radius": "crisp",
+   "motion": "instant",
+   "density": "compact",
+   "ergonomics": [
+    "audit log",
+    "role-based visibility",
+    "dangerous actions confirmed"
+   ],
+   "avoid": [
+    "unlabeled toggles"
+   ]
+  },
+  "fashion-ecommerce": {
+   "name": "Fashion e-commerce",
+   "sector": "commerce",
+   "surface": "brand",
+   "palette": "cotton-indigo",
+   "fonts": "couture",
+   "radius": "crisp",
+   "motion": "editorial",
+   "density": "comfortable",
+   "ergonomics": [
+    "large product photos",
+    "size guide near CTA"
+   ],
+   "avoid": [
+    "countdown timers that reset"
+   ]
+  },
+  "luxury-goods": {
+   "name": "Luxury goods",
+   "sector": "commerce",
+   "surface": "brand",
+   "palette": "marble-gold",
+   "fonts": "couture",
+   "radius": "crisp",
+   "motion": "editorial",
+   "density": "comfortable",
+   "ergonomics": [
+    "generous whitespace",
+    "craftsmanship story"
+   ],
+   "avoid": [
+    "discount badges"
+   ]
+  },
+  "grocery-delivery": {
+   "name": "Grocery delivery",
+   "sector": "commerce",
+   "surface": "brand",
+   "palette": "olive-grove",
+   "fonts": "friendly-product",
+   "radius": "soft",
+   "motion": "precise",
+   "density": "compact",
+   "ergonomics": [
+    "fast re-order",
+    "substitutions clear"
+   ],
+   "avoid": [
+    "tiny quantity steppers"
+   ]
+  },
+  "marketplace": {
+   "name": "Two-sided marketplace",
+   "sector": "commerce",
+   "surface": "brand",
+   "palette": "terracotta-clay",
+   "fonts": "friendly-product",
+   "radius": "standard",
+   "motion": "precise",
+   "density": "comfortable",
+   "ergonomics": [
+    "trust signals from real reviews",
+    "seller info"
+   ],
+   "avoid": [
+    "fabricated testimonials"
+   ]
+  },
+  "electronics-retail": {
+   "name": "Electronics retail",
+   "sector": "commerce",
+   "surface": "brand",
+   "palette": "cleanroom",
+   "fonts": "precise-tech",
+   "radius": "standard",
+   "motion": "precise",
+   "density": "comfortable",
+   "ergonomics": [
+    "spec comparison tables",
+    "stock status"
+   ],
+   "avoid": [
+    "spec sheets as images"
+   ]
+  },
+  "furniture-home": {
+   "name": "Furniture & home goods",
+   "sector": "commerce",
+   "surface": "brand",
+   "palette": "hearth",
+   "fonts": "crafted",
+   "radius": "soft",
+   "motion": "editorial",
+   "density": "comfortable",
+   "ergonomics": [
+    "room context photos",
+    "dimensions in both units"
+   ],
+   "avoid": [
+    "endless carousels"
+   ]
+  },
+  "beauty-cosmetics": {
+   "name": "Beauty & cosmetics",
+   "sector": "commerce",
+   "surface": "brand",
+   "palette": "rose-clay",
+   "fonts": "couture",
+   "radius": "soft",
+   "motion": "editorial",
+   "density": "comfortable",
+   "ergonomics": [
+    "shade finder",
+    "ingredient lists"
+   ],
+   "avoid": [
+    "airbrushed-only imagery"
+   ]
+  },
+  "pet-supplies": {
+   "name": "Pet supplies",
+   "sector": "commerce",
+   "surface": "brand",
+   "palette": "warm-felt",
+   "fonts": "playful",
+   "radius": "round",
+   "motion": "springy",
+   "density": "comfortable",
+   "ergonomics": [
+    "subscribe and save clarity",
+    "pet profile"
+   ],
+   "avoid": [
+    "cluttered promo grids"
+   ]
+  },
+  "subscription-box": {
+   "name": "Subscription box",
+   "sector": "commerce",
+   "surface": "brand",
+   "palette": "terracotta-clay",
+   "fonts": "friendly-product",
+   "radius": "soft",
+   "motion": "springy",
+   "density": "comfortable",
+   "ergonomics": [
+    "skip/pause as easy as subscribe"
+   ],
+   "avoid": [
+    "hidden cancellation"
+   ]
+  },
+  "b2b-wholesale": {
+   "name": "B2B wholesale ordering",
+   "sector": "commerce",
+   "surface": "utility",
+   "palette": "rust-iron",
+   "fonts": "industrial",
+   "radius": "crisp",
+   "motion": "instant",
+   "density": "compact",
+   "ergonomics": [
+    "quick order by SKU",
+    "price tiers visible"
+   ],
+   "avoid": [
+    "consumer-style hero sections"
+   ]
+  },
+  "point-of-sale": {
+   "name": "Point of sale",
+   "sector": "commerce",
+   "surface": "utility",
+   "palette": "graphite-brass",
+   "fonts": "data-dense",
+   "radius": "standard",
+   "motion": "instant",
+   "density": "compact",
+   "ergonomics": [
+    "huge tap targets",
+    "offline state",
+    "receipt options"
+   ],
+   "avoid": [
+    "small text under bright lighting"
+   ]
+  },
+  "inventory": {
+   "name": "Inventory & warehouse",
+   "sector": "commerce",
+   "surface": "utility",
+   "palette": "concrete-safety",
+   "fonts": "industrial",
+   "radius": "crisp",
+   "motion": "instant",
+   "density": "compact",
+   "ergonomics": [
+    "scanner input",
+    "bin locations",
+    "low-stock alerts"
+   ],
+   "avoid": [
+    "drag and drop as the only way"
+   ]
+  },
+  "restaurant": {
+   "name": "Restaurant",
+   "sector": "hospitality",
+   "surface": "brand",
+   "palette": "espresso-crema",
+   "fonts": "hospitality",
+   "radius": "soft",
+   "motion": "editorial",
+   "density": "comfortable",
+   "ergonomics": [
+    "menu as HTML text, not PDF",
+    "hours and booking up top"
+   ],
+   "avoid": [
+    "autoplay video headers"
+   ]
+  },
+  "coffee-roastery": {
+   "name": "Coffee roastery",
+   "sector": "hospitality",
+   "surface": "brand",
+   "palette": "espresso-crema",
+   "fonts": "crafted",
+   "radius": "soft",
+   "motion": "editorial",
+   "density": "comfortable",
+   "ergonomics": [
+    "origin and roast details",
+    "subscription"
+   ],
+   "avoid": [
+    "generic stock latte art"
+   ]
+  },
+  "hotel": {
+   "name": "Hotel & resort",
+   "sector": "hospitality",
+   "surface": "brand",
+   "palette": "ivory-silk",
+   "fonts": "hospitality",
+   "radius": "soft",
+   "motion": "editorial",
+   "density": "comfortable",
+   "ergonomics": [
+    "date picker that works on mobile",
+    "total price early"
+   ],
+   "avoid": [
+    "surprise fees at checkout"
+   ]
+  },
+  "travel-booking": {
+   "name": "Travel booking",
+   "sector": "hospitality",
+   "surface": "brand",
+   "palette": "pine-trail",
+   "fonts": "friendly-product",
+   "radius": "standard",
+   "motion": "precise",
+   "density": "comfortable",
+   "ergonomics": [
+    "filters that keep state",
+    "price calendar"
+   ],
+   "avoid": [
+    "fake scarcity messages"
+   ]
+  },
+  "food-delivery": {
+   "name": "Food delivery",
+   "sector": "hospitality",
+   "surface": "brand",
+   "palette": "basalt-lava",
+   "fonts": "friendly-product",
+   "radius": "soft",
+   "motion": "springy",
+   "density": "comfortable",
+   "ergonomics": [
+    "live order status",
+    "reorder"
+   ],
+   "avoid": [
+    "notification spam"
+   ]
+  },
+  "winery-brewery": {
+   "name": "Winery & brewery",
+   "sector": "hospitality",
+   "surface": "brand",
+   "palette": "oak-leather",
+   "fonts": "crafted",
+   "radius": "standard",
+   "motion": "editorial",
+   "density": "comfortable",
+   "ergonomics": [
+    "age gate done respectfully",
+    "tasting notes"
+   ],
+   "avoid": [
+    "faux-vintage clutter"
+   ]
+  },
+  "events-venue": {
+   "name": "Events & venues",
+   "sector": "hospitality",
+   "surface": "brand",
+   "palette": "vinyl-neon",
+   "fonts": "expressive",
+   "radius": "standard",
+   "motion": "editorial",
+   "density": "comfortable",
+   "ergonomics": [
+    "lineup and date first",
+    "accessible seating info"
+   ],
+   "avoid": [
+    "tiny ticket buttons"
+   ]
+  },
+  "catering": {
+   "name": "Catering",
+   "sector": "hospitality",
+   "surface": "brand",
+   "palette": "olive-grove",
+   "fonts": "crafted",
+   "radius": "soft",
+   "motion": "calm",
+   "density": "comfortable",
+   "ergonomics": [
+    "quote request form",
+    "menu packages"
+   ],
+   "avoid": [
+    "image-only menus"
+   ]
+  },
+  "recipe-cooking": {
+   "name": "Recipes & cooking",
+   "sector": "hospitality",
+   "surface": "brand",
+   "palette": "olive-grove",
+   "fonts": "crafted",
+   "radius": "soft",
+   "motion": "calm",
+   "density": "comfortable",
+   "ergonomics": [
+    "recipe card first, story later",
+    "step timers",
+    "screen-awake mode"
+   ],
+   "avoid": [
+    "life story before the ingredients"
+   ]
+  },
+  "ride-hailing": {
+   "name": "Ride hailing",
+   "sector": "mobility",
+   "surface": "brand",
+   "palette": "asphalt-lane",
+   "fonts": "precise-tech",
+   "radius": "soft",
+   "motion": "precise",
+   "density": "comfortable",
+   "ergonomics": [
+    "map first",
+    "ETA and price before confirm"
+   ],
+   "avoid": [
+    "low-contrast map overlays"
+   ]
+  },
+  "ev-charging": {
+   "name": "EV charging",
+   "sector": "mobility",
+   "surface": "utility",
+   "palette": "solar-cell",
+   "fonts": "precise-tech",
+   "radius": "standard",
+   "motion": "precise",
+   "density": "comfortable",
+   "ergonomics": [
+    "charger status at a glance",
+    "plug types"
+   ],
+   "avoid": [
+    "ambiguous availability colors"
+   ]
+  },
+  "logistics-fleet": {
+   "name": "Logistics & fleet",
+   "sector": "mobility",
+   "surface": "utility",
+   "palette": "rust-iron",
+   "fonts": "data-dense",
+   "radius": "crisp",
+   "motion": "instant",
+   "density": "compact",
+   "ergonomics": [
+    "map + table sync",
+    "exceptions first"
+   ],
+   "avoid": [
+    "map-only views"
+   ]
+  },
+  "automotive": {
+   "name": "Automotive brand",
+   "sector": "mobility",
+   "surface": "brand",
+   "palette": "granite-steel",
+   "fonts": "expressive",
+   "radius": "crisp",
+   "motion": "editorial",
+   "density": "comfortable",
+   "ergonomics": [
+    "configurator with clear price changes"
+   ],
+   "avoid": [
+    "heavy scroll-jacking"
+   ]
+  },
+  "aviation": {
+   "name": "Aviation & airlines",
+   "sector": "mobility",
+   "surface": "brand",
+   "palette": "harbor-navy",
+   "fonts": "precise-tech",
+   "radius": "standard",
+   "motion": "precise",
+   "density": "comfortable",
+   "ergonomics": [
+    "boarding pass offline",
+    "gate changes prominent"
+   ],
+   "avoid": [
+    "upsells blocking check-in"
+   ]
+  },
+  "public-transit": {
+   "name": "Public transit",
+   "sector": "mobility",
+   "surface": "utility",
+   "palette": "civic-stone",
+   "fonts": "civic",
+   "radius": "standard",
+   "motion": "instant",
+   "density": "comfortable",
+   "ergonomics": [
+    "line colors plus names",
+    "real-time delays"
+   ],
+   "avoid": [
+    "color as the only line identifier"
+   ]
+  },
+  "bike-scooter": {
+   "name": "Bike & scooter sharing",
+   "sector": "mobility",
+   "surface": "brand",
+   "palette": "meadow",
+   "fonts": "friendly-product",
+   "radius": "round",
+   "motion": "springy",
+   "density": "comfortable",
+   "ergonomics": [
+    "unlock flow in two taps",
+    "parking rules"
+   ],
+   "avoid": [
+    "tiny map pins"
+   ]
+  },
+  "manufacturing": {
+   "name": "Manufacturing (MES)",
+   "sector": "industry",
+   "surface": "utility",
+   "palette": "rust-iron",
+   "fonts": "industrial",
+   "radius": "crisp",
+   "motion": "instant",
+   "density": "compact",
+   "ergonomics": [
+    "glove-friendly targets",
+    "andon states"
+   ],
+   "avoid": [
+    "light gray text on shop-floor screens"
+   ]
+  },
+  "construction": {
+   "name": "Construction",
+   "sector": "industry",
+   "surface": "utility",
+   "palette": "concrete-safety",
+   "fonts": "industrial",
+   "radius": "crisp",
+   "motion": "instant",
+   "density": "comfortable",
+   "ergonomics": [
+    "outdoor-readable contrast",
+    "photo documentation"
+   ],
+   "avoid": [
+    "fine-print safety info"
+   ]
+  },
+  "energy-utilities": {
+   "name": "Energy & utilities",
+   "sector": "industry",
+   "surface": "brand",
+   "palette": "copper-wire",
+   "fonts": "trust-finance",
+   "radius": "standard",
+   "motion": "calm",
+   "density": "comfortable",
+   "ergonomics": [
+    "outage map",
+    "bill explanations"
+   ],
+   "avoid": [
+    "unexplained kWh jargon"
+   ]
+  },
+  "renewable-energy": {
+   "name": "Renewable energy",
+   "sector": "industry",
+   "surface": "brand",
+   "palette": "solar-cell",
+   "fonts": "precise-tech",
+   "radius": "standard",
+   "motion": "editorial",
+   "density": "comfortable",
+   "ergonomics": [
+    "real output data",
+    "savings estimates with assumptions"
+   ],
+   "avoid": [
+    "greenwashing copy"
+   ]
+  },
+  "oil-gas": {
+   "name": "Oil & gas operations",
+   "sector": "industry",
+   "surface": "utility",
+   "palette": "basalt-lava",
+   "fonts": "industrial",
+   "radius": "crisp",
+   "motion": "instant",
+   "density": "compact",
+   "ergonomics": [
+    "alarm hierarchy",
+    "shift handover notes"
+   ],
+   "avoid": [
+    "alarm floods without grouping"
+   ]
+  },
+  "semiconductors": {
+   "name": "Semiconductors & hardware",
+   "sector": "industry",
+   "surface": "brand",
+   "palette": "cleanroom",
+   "fonts": "precise-tech",
+   "radius": "crisp",
+   "motion": "precise",
+   "density": "comfortable",
+   "ergonomics": [
+    "datasheets as HTML",
+    "part search"
+   ],
+   "avoid": [
+    "PDF-only specs"
+   ]
+  },
+  "agriculture": {
+   "name": "Agriculture & farming",
+   "sector": "industry",
+   "surface": "utility",
+   "palette": "meadow",
+   "fonts": "industrial",
+   "radius": "standard",
+   "motion": "calm",
+   "density": "comfortable",
+   "ergonomics": [
+    "field maps",
+    "offline sync",
+    "sunlight-readable"
+   ],
+   "avoid": [
+    "small type for outdoor use"
+   ]
+  },
+  "mining": {
+   "name": "Mining",
+   "sector": "industry",
+   "surface": "utility",
+   "palette": "basalt-lava",
+   "fonts": "industrial",
+   "radius": "crisp",
+   "motion": "instant",
+   "density": "compact",
+   "ergonomics": [
+    "safety status first",
+    "shift dashboards"
+   ],
+   "avoid": [
+    "decorative charts"
+   ]
+  },
+  "robotics": {
+   "name": "Robotics",
+   "sector": "industry",
+   "surface": "brand",
+   "palette": "granite-steel",
+   "fonts": "precise-tech",
+   "radius": "crisp",
+   "motion": "precise",
+   "density": "comfortable",
+   "ergonomics": [
+    "real demo footage with captions",
+    "specs"
+   ],
+   "avoid": [
+    "sci-fi robot renders"
+   ]
+  },
+  "government-services": {
+   "name": "Government services",
+   "sector": "public",
+   "surface": "utility",
+   "palette": "civic-stone",
+   "fonts": "civic",
+   "radius": "standard",
+   "motion": "calm",
+   "density": "comfortable",
+   "ergonomics": [
+    "plain language",
+    "one thing per page",
+    "accessible forms"
+   ],
+   "avoid": [
+    "marketing tone",
+    "captchas without alternatives"
+   ]
+  },
+  "civic-tech": {
+   "name": "Civic tech & open data",
+   "sector": "public",
+   "surface": "brand",
+   "palette": "civic-stone",
+   "fonts": "civic",
+   "radius": "standard",
+   "motion": "calm",
+   "density": "comfortable",
+   "ergonomics": [
+    "data downloads",
+    "methodology pages"
+   ],
+   "avoid": [
+    "jargon-heavy headings"
+   ]
+  },
+  "legal-services": {
+   "name": "Legal services",
+   "sector": "public",
+   "surface": "brand",
+   "palette": "oak-leather",
+   "fonts": "editorial",
+   "radius": "crisp",
+   "motion": "calm",
+   "density": "comfortable",
+   "ergonomics": [
+    "practice areas clear",
+    "contact with confidentiality note"
+   ],
+   "avoid": [
+    "gavel and scales clip art"
+   ]
+  },
+  "legal-tech": {
+   "name": "Legal tech & contracts",
+   "sector": "public",
+   "surface": "utility",
+   "palette": "oak-leather",
+   "fonts": "data-dense",
+   "radius": "crisp",
+   "motion": "instant",
+   "density": "compact",
+   "ergonomics": [
+    "clause diff view",
+    "version history"
+   ],
+   "avoid": [
+    "reflowing documents during review"
+   ]
+  },
+  "nonprofit": {
+   "name": "Nonprofit & charity",
+   "sector": "public",
+   "surface": "brand",
+   "palette": "warm-felt",
+   "fonts": "friendly-product",
+   "radius": "soft",
+   "motion": "calm",
+   "density": "comfortable",
+   "ergonomics": [
+    "impact with real numbers and sources",
+    "easy donate"
+   ],
+   "avoid": [
+    "guilt-heavy imagery"
+   ]
+  },
+  "political-campaign": {
+   "name": "Political campaign",
+   "sector": "public",
+   "surface": "brand",
+   "palette": "newsprint",
+   "fonts": "newsroom",
+   "radius": "crisp",
+   "motion": "precise",
+   "density": "comfortable",
+   "ergonomics": [
+    "issues pages",
+    "volunteer sign-up"
+   ],
+   "avoid": [
+    "fabricated endorsements"
+   ]
+  },
+  "k12-education": {
+   "name": "K-12 education",
+   "sector": "education",
+   "surface": "brand",
+   "palette": "crayon-primary",
+   "fonts": "learning",
+   "radius": "round",
+   "motion": "springy",
+   "density": "comfortable",
+   "ergonomics": [
+    "parent and student paths",
+    "readable type"
+   ],
+   "avoid": [
+    "tiny tap targets for kids"
+   ]
+  },
+  "higher-education": {
+   "name": "University & higher education",
+   "sector": "education",
+   "surface": "brand",
+   "palette": "chalkboard",
+   "fonts": "literary",
+   "radius": "standard",
+   "motion": "editorial",
+   "density": "comfortable",
+   "ergonomics": [
+    "program finder",
+    "deadlines prominent"
+   ],
+   "avoid": [
+    "stock campus drone shots everywhere"
+   ]
+  },
+  "online-courses": {
+   "name": "Online courses (e-learning)",
+   "sector": "education",
+   "surface": "brand",
+   "palette": "chalkboard",
+   "fonts": "learning",
+   "radius": "soft",
+   "motion": "calm",
+   "density": "comfortable",
+   "ergonomics": [
+    "progress and resume",
+    "captions on every video"
+   ],
+   "avoid": [
+    "autoplay with sound"
+   ]
+  },
+  "language-learning": {
+   "name": "Language learning",
+   "sector": "education",
+   "surface": "brand",
+   "palette": "crayon-primary",
+   "fonts": "playful",
+   "radius": "round",
+   "motion": "springy",
+   "density": "comfortable",
+   "ergonomics": [
+    "short lessons",
+    "audio controls",
+    "streaks optional"
+   ],
+   "avoid": [
+    "punishing streak loss"
+   ]
+  },
+  "lms-admin": {
+   "name": "LMS administration",
+   "sector": "education",
+   "surface": "utility",
+   "palette": "chalkboard",
+   "fonts": "data-dense",
+   "radius": "standard",
+   "motion": "instant",
+   "density": "compact",
+   "ergonomics": [
+    "gradebook keyboard entry",
+    "bulk enrolment"
+   ],
+   "avoid": [
+    "modal stacks"
+   ]
+  },
+  "library-archive": {
+   "name": "Library & archive",
+   "sector": "education",
+   "surface": "brand",
+   "palette": "parchment-ink",
+   "fonts": "literary",
+   "radius": "crisp",
+   "motion": "calm",
+   "density": "comfortable",
+   "ergonomics": [
+    "search first",
+    "citation export"
+   ],
+   "avoid": [
+    "ornamental type for body text"
+   ]
+  },
+  "museum": {
+   "name": "Museum & gallery",
+   "sector": "culture",
+   "surface": "brand",
+   "palette": "marble-gold",
+   "fonts": "literary",
+   "radius": "crisp",
+   "motion": "editorial",
+   "density": "comfortable",
+   "ergonomics": [
+    "visit info up top",
+    "art large and uncropped"
+   ],
+   "avoid": [
+    "text over artworks"
+   ]
+  },
+  "news-publisher": {
+   "name": "News publisher",
+   "sector": "media",
+   "surface": "brand",
+   "palette": "newsprint",
+   "fonts": "newsroom",
+   "radius": "crisp",
+   "motion": "precise",
+   "density": "comfortable",
+   "ergonomics": [
+    "readable article width",
+    "correction notices"
+   ],
+   "avoid": [
+    "autoplay video and pop-up stacks"
+   ]
+  },
+  "magazine": {
+   "name": "Magazine & longform",
+   "sector": "media",
+   "surface": "brand",
+   "palette": "ink-paper",
+   "fonts": "editorial",
+   "radius": "crisp",
+   "motion": "editorial",
+   "density": "comfortable",
+   "ergonomics": [
+    "measure 60-75 characters",
+    "pull quotes"
+   ],
+   "avoid": [
+    "ads breaking paragraphs"
+   ]
+  },
+  "podcast": {
+   "name": "Podcast",
+   "sector": "media",
+   "surface": "brand",
+   "palette": "vinyl-neon",
+   "fonts": "expressive",
+   "radius": "soft",
+   "motion": "springy",
+   "density": "comfortable",
+   "ergonomics": [
+    "persistent player",
+    "transcripts"
+   ],
+   "avoid": [
+    "player without keyboard support"
+   ]
+  },
+  "music-streaming": {
+   "name": "Music streaming",
+   "sector": "media",
+   "surface": "brand",
+   "palette": "vinyl-neon",
+   "fonts": "expressive",
+   "radius": "soft",
+   "motion": "springy",
+   "density": "compact",
+   "ergonomics": [
+    "dark mode first",
+    "queue control"
+   ],
+   "avoid": [
+    "album art behind text without scrim"
+   ]
+  },
+  "video-streaming": {
+   "name": "Video streaming",
+   "sector": "media",
+   "surface": "brand",
+   "palette": "film-grain",
+   "fonts": "expressive",
+   "radius": "standard",
+   "motion": "editorial",
+   "density": "comfortable",
+   "ergonomics": [
+    "continue watching first",
+    "captions settings"
+   ],
+   "avoid": [
+    "autoplay previews with sound"
+   ]
+  },
+  "photography-portfolio": {
+   "name": "Photography portfolio",
+   "sector": "media",
+   "surface": "brand",
+   "palette": "film-grain",
+   "fonts": "literary",
+   "radius": "crisp",
+   "motion": "editorial",
+   "density": "comfortable",
+   "ergonomics": [
+    "images first, chrome minimal",
+    "fast loading"
+   ],
+   "avoid": [
+    "watermarks over the whole image"
+   ]
+  },
+  "book-publishing": {
+   "name": "Book publishing",
+   "sector": "media",
+   "surface": "brand",
+   "palette": "parchment-ink",
+   "fonts": "bookish",
+   "radius": "crisp",
+   "motion": "editorial",
+   "density": "comfortable",
+   "ergonomics": [
+    "excerpts readable on mobile",
+    "author pages"
+   ],
+   "avoid": [
+    "covers as tiny thumbnails"
+   ]
+  },
+  "gaming-studio": {
+   "name": "Game studio",
+   "sector": "media",
+   "surface": "brand",
+   "palette": "console-green",
+   "fonts": "expressive",
+   "radius": "standard",
+   "motion": "springy",
+   "density": "comfortable",
+   "ergonomics": [
+    "trailer with captions",
+    "platforms and dates clear"
+   ],
+   "avoid": [
+    "unskippable intros"
+   ]
+  },
+  "esports": {
+   "name": "Esports",
+   "sector": "media",
+   "surface": "brand",
+   "palette": "vinyl-neon",
+   "fonts": "athletic",
+   "radius": "crisp",
+   "motion": "springy",
+   "density": "compact",
+   "ergonomics": [
+    "live match states",
+    "schedules in local time"
+   ],
+   "avoid": [
+    "flashing effects without warning"
+   ]
+  },
+  "creator-economy": {
+   "name": "Creator platform",
+   "sector": "media",
+   "surface": "brand",
+   "palette": "rose-clay",
+   "fonts": "friendly-product",
+   "radius": "soft",
+   "motion": "springy",
+   "density": "comfortable",
+   "ergonomics": [
+    "earnings clarity",
+    "content calendar"
+   ],
+   "avoid": [
+    "vanity follower counts as the hero"
+   ]
+  },
+  "social-network": {
+   "name": "Social network",
+   "sector": "media",
+   "surface": "brand",
+   "palette": "porcelain-cobalt",
+   "fonts": "friendly-product",
+   "radius": "soft",
+   "motion": "springy",
+   "density": "comfortable",
+   "ergonomics": [
+    "chronological option",
+    "clear privacy settings"
+   ],
+   "avoid": [
+    "infinite scroll with no end state"
+   ]
+  },
+  "dating": {
+   "name": "Dating",
+   "sector": "media",
+   "surface": "brand",
+   "palette": "rose-clay",
+   "fonts": "friendly-product",
+   "radius": "round",
+   "motion": "springy",
+   "density": "comfortable",
+   "ergonomics": [
+    "safety tools visible",
+    "respectful copy"
+   ],
+   "avoid": [
+    "manipulative paywalls"
+   ]
+  },
+  "community-forum": {
+   "name": "Community forum",
+   "sector": "media",
+   "surface": "utility",
+   "palette": "warm-felt",
+   "fonts": "friendly-product",
+   "radius": "standard",
+   "motion": "precise",
+   "density": "compact",
+   "ergonomics": [
+    "thread readability",
+    "moderation tools"
+   ],
+   "avoid": [
+    "nested replies without indentation cues"
+   ]
+  },
+  "real-estate": {
+   "name": "Real estate",
+   "sector": "lifestyle",
+   "surface": "brand",
+   "palette": "sandstone",
+   "fonts": "hospitality",
+   "radius": "standard",
+   "motion": "editorial",
+   "density": "comfortable",
+   "ergonomics": [
+    "map + list",
+    "price history",
+    "floor plans"
+   ],
+   "avoid": [
+    "carousels as the only photo view"
+   ]
+  },
+  "property-management": {
+   "name": "Property management",
+   "sector": "lifestyle",
+   "surface": "utility",
+   "palette": "sandstone",
+   "fonts": "data-dense",
+   "radius": "standard",
+   "motion": "instant",
+   "density": "compact",
+   "ergonomics": [
+    "maintenance requests with status",
+    "rent ledger"
+   ],
+   "avoid": [
+    "unread counts without filters"
+   ]
+  },
+  "architecture-studio": {
+   "name": "Architecture studio",
+   "sector": "lifestyle",
+   "surface": "brand",
+   "palette": "concrete-safety",
+   "fonts": "geometric",
+   "radius": "crisp",
+   "motion": "editorial",
+   "density": "comfortable",
+   "ergonomics": [
+    "project grids",
+    "drawings zoomable"
+   ],
+   "avoid": [
+    "illegible thin type on photos"
+   ]
+  },
+  "interior-design": {
+   "name": "Interior design",
+   "sector": "lifestyle",
+   "surface": "brand",
+   "palette": "hearth",
+   "fonts": "couture",
+   "radius": "soft",
+   "motion": "editorial",
+   "density": "comfortable",
+   "ergonomics": [
+    "before/after",
+    "material swatches"
+   ],
+   "avoid": [
+    "endless masonry without context"
+   ]
+  },
+  "home-services": {
+   "name": "Home services & trades",
+   "sector": "lifestyle",
+   "surface": "brand",
+   "palette": "warm-felt",
+   "fonts": "slab",
+   "radius": "standard",
+   "motion": "precise",
+   "density": "comfortable",
+   "ergonomics": [
+    "call and quote buttons sticky on mobile",
+    "service areas"
+   ],
+   "avoid": [
+    "hidden phone numbers"
+   ]
+  },
+  "wedding-events": {
+   "name": "Weddings & events",
+   "sector": "lifestyle",
+   "surface": "brand",
+   "palette": "ivory-silk",
+   "fonts": "hospitality",
+   "radius": "soft",
+   "motion": "editorial",
+   "density": "comfortable",
+   "ergonomics": [
+    "RSVP flow",
+    "schedule",
+    "venue map"
+   ],
+   "avoid": [
+    "script fonts for body text"
+   ]
+  },
+  "fashion-brand": {
+   "name": "Fashion brand",
+   "sector": "lifestyle",
+   "surface": "brand",
+   "palette": "cotton-indigo",
+   "fonts": "couture",
+   "radius": "crisp",
+   "motion": "editorial",
+   "density": "comfortable",
+   "ergonomics": [
+    "lookbook storytelling",
+    "shop the look"
+   ],
+   "avoid": [
+    "low-contrast text on photos"
+   ]
+  },
+  "spa-wellness": {
+   "name": "Spa & wellness",
+   "sector": "lifestyle",
+   "surface": "brand",
+   "palette": "mineral-spring",
+   "fonts": "calm",
+   "radius": "soft",
+   "motion": "calm",
+   "density": "comfortable",
+   "ergonomics": [
+    "booking calendar",
+    "treatment durations and prices"
+   ],
+   "avoid": [
+    "spa stock imagery clichés"
+   ]
+  },
+  "yoga-studio": {
+   "name": "Yoga & pilates studio",
+   "sector": "lifestyle",
+   "surface": "brand",
+   "palette": "sage-linen",
+   "fonts": "calm",
+   "radius": "soft",
+   "motion": "calm",
+   "density": "comfortable",
+   "ergonomics": [
+    "class schedule filters",
+    "beginner info"
+   ],
+   "avoid": [
+    "sanskrit-only headings"
+   ]
+  },
+  "sports-club": {
+   "name": "Sports club",
+   "sector": "lifestyle",
+   "surface": "brand",
+   "palette": "clay-court",
+   "fonts": "athletic",
+   "radius": "standard",
+   "motion": "springy",
+   "density": "comfortable",
+   "ergonomics": [
+    "fixtures and results",
+    "membership"
+   ],
+   "avoid": [
+    "sponsor logos above content"
+   ]
+  },
+  "outdoor-gear": {
+   "name": "Outdoor gear",
+   "sector": "lifestyle",
+   "surface": "brand",
+   "palette": "pine-trail",
+   "fonts": "industrial",
+   "radius": "standard",
+   "motion": "precise",
+   "density": "comfortable",
+   "ergonomics": [
+    "specs and conditions",
+    "size charts"
+   ],
+   "avoid": [
+    "tiny product photos"
+   ]
+  },
+  "travel-guide": {
+   "name": "Travel guide & blog",
+   "sector": "lifestyle",
+   "surface": "brand",
+   "palette": "pine-trail",
+   "fonts": "editorial",
+   "radius": "soft",
+   "motion": "editorial",
+   "density": "comfortable",
+   "ergonomics": [
+    "maps with lists",
+    "offline save"
+   ],
+   "avoid": [
+    "popups before content"
+   ]
+  },
+  "parenting": {
+   "name": "Parenting & family",
+   "sector": "lifestyle",
+   "surface": "brand",
+   "palette": "crayon-primary",
+   "fonts": "friendly-product",
+   "radius": "round",
+   "motion": "calm",
+   "density": "comfortable",
+   "ergonomics": [
+    "one-hand use",
+    "trustworthy sources"
+   ],
+   "avoid": [
+    "fear-based headlines"
+   ]
+  },
+  "senior-care": {
+   "name": "Senior care",
+   "sector": "lifestyle",
+   "surface": "brand",
+   "palette": "sage-linen",
+   "fonts": "clinical",
+   "radius": "soft",
+   "motion": "calm",
+   "density": "comfortable",
+   "ergonomics": [
+    "18px+ body text",
+    "phone contact prominent"
+   ],
+   "avoid": [
+    "gestures as the only control"
+   ]
+  },
+  "kids-app": {
+   "name": "Kids app",
+   "sector": "lifestyle",
+   "surface": "brand",
+   "palette": "crayon-primary",
+   "fonts": "playful",
+   "radius": "round",
+   "motion": "springy",
+   "density": "comfortable",
+   "ergonomics": [
+    "big targets",
+    "parent gate for purchases"
+   ],
+   "avoid": [
+    "dark patterns and ads"
+   ]
+  },
+  "craft-maker": {
+   "name": "Craft & maker shop",
+   "sector": "lifestyle",
+   "surface": "brand",
+   "palette": "terracotta-clay",
+   "fonts": "crafted",
+   "radius": "soft",
+   "motion": "calm",
+   "density": "comfortable",
+   "ergonomics": [
+    "process photos",
+    "materials"
+   ],
+   "avoid": [
+    "generic marketplace look"
+   ]
+  },
+  "personal-portfolio": {
+   "name": "Personal portfolio",
+   "sector": "lifestyle",
+   "surface": "brand",
+   "palette": "ink-paper",
+   "fonts": "editorial",
+   "radius": "crisp",
+   "motion": "editorial",
+   "density": "comfortable",
+   "ergonomics": [
+    "work first",
+    "contact simple"
+   ],
+   "avoid": [
+    "skill bars with percentages"
+   ]
+  },
+  "productivity-app": {
+   "name": "Personal productivity app",
+   "sector": "software",
+   "surface": "utility",
+   "palette": "lab-neutral",
+   "fonts": "friendly-product",
+   "radius": "standard",
+   "motion": "instant",
+   "density": "comfortable",
+   "ergonomics": [
+    "quick capture",
+    "keyboard shortcuts",
+    "sync status"
+   ],
+   "avoid": [
+    "onboarding walls"
+   ]
+  },
+  "note-taking": {
+   "name": "Notes & knowledge base",
+   "sector": "software",
+   "surface": "utility",
+   "palette": "parchment-ink",
+   "fonts": "bookish",
+   "radius": "standard",
+   "motion": "instant",
+   "density": "comfortable",
+   "ergonomics": [
+    "fast search",
+    "readable editor width"
+   ],
+   "avoid": [
+    "toolbars covering text"
+   ]
+  },
+  "calendar-scheduling": {
+   "name": "Calendar & scheduling",
+   "sector": "software",
+   "surface": "utility",
+   "palette": "porcelain-cobalt",
+   "fonts": "data-dense",
+   "radius": "standard",
+   "motion": "instant",
+   "density": "compact",
+   "ergonomics": [
+    "time zones explicit",
+    "drag plus keyboard"
+   ],
+   "avoid": [
+    "color-only event categories"
+   ]
+  },
+  "messaging": {
+   "name": "Messaging & chat",
+   "sector": "software",
+   "surface": "utility",
+   "palette": "porcelain-cobalt",
+   "fonts": "friendly-product",
+   "radius": "soft",
+   "motion": "precise",
+   "density": "compact",
+   "ergonomics": [
+    "composer always reachable",
+    "read states"
+   ],
+   "avoid": [
+    "animated typing everywhere"
+   ]
+  },
+  "email-client": {
+   "name": "Email client",
+   "sector": "software",
+   "surface": "utility",
+   "palette": "lab-neutral",
+   "fonts": "data-dense",
+   "radius": "standard",
+   "motion": "instant",
+   "density": "compact",
+   "ergonomics": [
+    "triage shortcuts",
+    "undo send"
+   ],
+   "avoid": [
+    "hidden archive/delete"
+   ]
+  },
+  "password-manager": {
+   "name": "Password manager",
+   "sector": "software",
+   "surface": "utility",
+   "palette": "sapphire-vault",
+   "fonts": "precise-tech",
+   "radius": "standard",
+   "motion": "precise",
+   "density": "compact",
+   "ergonomics": [
+    "copy feedback",
+    "breach alerts with steps"
+   ],
+   "avoid": [
+    "auto-reveal of secrets"
+   ]
+  },
+  "smart-home": {
+   "name": "Smart home",
+   "sector": "software",
+   "surface": "brand",
+   "palette": "cleanroom",
+   "fonts": "geometric",
+   "radius": "soft",
+   "motion": "calm",
+   "density": "comfortable",
+   "ergonomics": [
+    "device states readable at a glance",
+    "offline device errors"
+   ],
+   "avoid": [
+    "unlabeled icon-only toggles"
+   ]
+  },
+  "wearables": {
+   "name": "Wearables companion app",
+   "sector": "software",
+   "surface": "brand",
+   "palette": "console-green",
+   "fonts": "athletic",
+   "radius": "round",
+   "motion": "springy",
+   "density": "comfortable",
+   "ergonomics": [
+    "sync status",
+    "glanceable rings with numbers"
+   ],
+   "avoid": [
+    "charts without units"
+   ]
+  },
+  "hr-recruiting": {
+   "name": "Recruiting & ATS",
+   "sector": "software",
+   "surface": "utility",
+   "palette": "harbor-navy",
+   "fonts": "data-dense",
+   "radius": "standard",
+   "motion": "instant",
+   "density": "compact",
+   "ergonomics": [
+    "candidate pipeline",
+    "interview scheduling"
+   ],
+   "avoid": [
+    "unconscious-bias-prone photo grids"
+   ]
+  },
+  "job-board": {
+   "name": "Job board",
+   "sector": "commerce",
+   "surface": "brand",
+   "palette": "graphite-brass",
+   "fonts": "friendly-product",
+   "radius": "standard",
+   "motion": "precise",
+   "density": "comfortable",
+   "ergonomics": [
+    "salary ranges visible",
+    "filters"
+   ],
+   "avoid": [
+    "fake application counts"
+   ]
+  },
+  "freelance-platform": {
+   "name": "Freelance platform",
+   "sector": "commerce",
+   "surface": "brand",
+   "palette": "terracotta-clay",
+   "fonts": "friendly-product",
+   "radius": "standard",
+   "motion": "precise",
+   "density": "comfortable",
+   "ergonomics": [
+    "escrow status",
+    "portfolio previews"
+   ],
+   "avoid": [
+    "hidden fees"
+   ]
+  },
+  "coworking": {
+   "name": "Coworking space",
+   "sector": "lifestyle",
+   "surface": "brand",
+   "palette": "sandstone",
+   "fonts": "geometric",
+   "radius": "soft",
+   "motion": "calm",
+   "density": "comfortable",
+   "ergonomics": [
+    "booking and day passes",
+    "photos of real space"
+   ],
+   "avoid": [
+    "lifestyle stock photos"
+   ]
+  },
+  "church-faith": {
+   "name": "Faith community",
+   "sector": "public",
+   "surface": "brand",
+   "palette": "ivory-silk",
+   "fonts": "literary",
+   "radius": "soft",
+   "motion": "calm",
+   "density": "comfortable",
+   "ergonomics": [
+    "service times",
+    "livestream",
+    "giving"
+   ],
+   "avoid": [
+    "cluttered event calendars"
+   ]
+  },
+  "funeral-services": {
+   "name": "Funeral services",
+   "sector": "public",
+   "surface": "brand",
+   "palette": "sage-linen",
+   "fonts": "literary",
+   "radius": "soft",
+   "motion": "calm",
+   "density": "comfortable",
+   "ergonomics": [
+    "calm tone",
+    "price transparency",
+    "contact by phone"
+   ],
+   "avoid": [
+    "bright accents and upbeat motion"
+   ]
+  },
+  "cannabis-retail": {
+   "name": "Cannabis retail",
+   "sector": "commerce",
+   "surface": "brand",
+   "palette": "meadow",
+   "fonts": "friendly-product",
+   "radius": "soft",
+   "motion": "calm",
+   "density": "comfortable",
+   "ergonomics": [
+    "age gate",
+    "dosage information",
+    "local compliance"
+   ],
+   "avoid": [
+    "stoner clichés"
+   ]
+  },
+  "art-supplies": {
+   "name": "Art supplies",
+   "sector": "commerce",
+   "surface": "brand",
+   "palette": "crayon-primary",
+   "fonts": "crafted",
+   "radius": "soft",
+   "motion": "springy",
+   "density": "comfortable",
+   "ergonomics": [
+    "color swatches accurate",
+    "project ideas"
+   ],
+   "avoid": [
+    "low-contrast pastel text"
+   ]
+  }
+ }
+}

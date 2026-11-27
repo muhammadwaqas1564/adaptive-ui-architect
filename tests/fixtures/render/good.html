@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Harbor Ledger</title>
+<style>
+  :root { --bg: #F3F5F8; --text: #121A26; --muted: #4F5A69; --accent: #1F4E8C; }
+  * { box-sizing: border-box; }
+  body { margin: 0; font: 16px/1.6 system-ui, sans-serif; color: var(--text); background: var(--bg); }
+  main { max-width: 64rem; width: 100%; margin: 0 auto; padding: 24px 16px; }
+  .muted { color: var(--muted); }
+  .actions { display: flex; flex-wrap: wrap; gap: 12px; }
+  button, .button { min-height: 44px; min-width: 44px; padding: 10px 16px; border-radius: 8px; border: 1px solid var(--accent);
+           background: var(--accent); color: #fff; font: inherit; text-decoration: none; display: inline-block; }
+  a { color: var(--accent); }
+  :focus-visible { outline: 3px solid var(--accent); outline-offset: 2px; }
+  .hero { width: 100%; height: auto; }
+</style>
+</head>
+<body>
+  <main>
+    <h1>Invoices that match your bills of lading</h1>
+    <p class="muted">Create an invoice from a shipment in two clicks. Read the <a href="/guide">import guide</a> to start.</p>
+    <img class="hero" src="data:image/gif;base64,R0lGODlhAQABAAAAACw=" alt="" width="640" height="10">
+    <div class="actions"><button type="button">Create invoice</button><a class="button" href="/demo">Watch the demo</a></div>
+    <label for="email">Work email</label><br>
+    <input id="email" type="email" style="min-height:44px; width:100%; max-width: 24rem; font: inherit; padding: 8px; border: 1px solid #727f8f; border-radius: 6px;">
+  </main>
+</body>
+</html>

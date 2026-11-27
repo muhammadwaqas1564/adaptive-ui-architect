@@ -1,0 +1,14 @@
+:root { --brand: #123456; }
+.title { font-family: "Poppins"; font-size: 11px; color: #111111; }
+.sub { font-family: "Lato"; color: #222222; text-align: justify; line-height: 1; }
+.mono { font-family: "Fira Code"; background: #333333; }
+.alt { font-family: "Merriweather"; border-color: #444444; }
+.a { color: #555555 !important; } .b { color: #666666 !important; } .c { color: #777777 !important; }
+.d { color: #888888 !important; } .e { color: #999999 !important; } .f { color: #AAAAAA !important; }
+.g { background: #BBBBBB; } .h { background: #CCCCCC; } .i { background: #DDDDDD; } .j { background: #EEEEEE; }
+.k { background: #FAFAFA; } .l { background: #F0F0F0; }
+.wide { width: 1200px; }
+.modal { z-index: 99999; }
+.btn:focus { outline: 0; }
+.spin { animation: spin 1s linear infinite; }
+@keyframes spin { to { transform: rotate(360deg); } }

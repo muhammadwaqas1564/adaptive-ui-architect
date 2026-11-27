@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<style>
+  body { margin: 0; font: 16px/1.5 system-ui, sans-serif; color: #222; background: #fff; }
+  header { position: sticky; top: 0; height: 64px; background: #fff; border-bottom: 1px solid #ddd; z-index: 10; }
+  .faint { color: #9a9a9a; }
+  .banner { width: 600px; height: 40px; background: #eee; }
+  .stack { position: relative; height: 60px; }
+  .stack button { position: absolute; top: 10px; }
+  .stack .b2 { left: 40px; }
+  .tools button { width: 16px; height: 16px; padding: 0; margin: 0 2px; border: 1px solid #333; background: #fff; }
+  .plain:focus { outline: none; }
+  .ghost { opacity: 0; }
+</style>
+</head>
+<body>
+  <header><a href="#top" class="logo">Home</a></header>
+  <main>
+    <p class="faint">This helper text is too light to read.</p>
+    <div class="banner">Wide promo banner</div>
+    <div class="stack"><button>Save draft</button><button class="b2">Publish</button></div>
+    <div class="tools"><button aria-label="Bold">B</button><button aria-label="Italic">I</button></div>
+    <button class="plain">No focus ring</button>
+    <a href="/hidden" class="ghost">Invisible link</a>
+    <a href="/first" tabindex="2">Jumps the queue</a>
+    <img src="data:image/gif;base64,R0lGODlhAQABAAAAACw=" width="40" height="40">
+  </main>
+</body>
+</html>

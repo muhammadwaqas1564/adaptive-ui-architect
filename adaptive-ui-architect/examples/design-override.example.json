@@ -1,0 +1,23 @@
+{
+  "$schema": "../assets/design-override.schema.json",
+  "industry": "fintech-payments",
+  "surface": "auto",
+  "mode": "balanced",
+  "research": "offline",
+  "platforms": ["web", "ios"],
+  "component_library": "shadcn/ui",
+  "brand": {
+    "colors": {
+      "light": {"accent": "#0B6E4F", "on_accent": "#FFFFFF"},
+      "dark": {"accent": "#5FD3A4", "on_accent": "#0A1410"}
+    },
+    "fonts": {"display": "Schibsted Grotesk", "body": "Public Sans"},
+    "radius": {"md": 10}
+  },
+  "rules": {
+    "disable": ["Y03"],
+    "allowed_colors": ["#0B6E4F", "#5FD3A4"],
+    "extra_banned_phrases": ["frictionless", "financial freedom"],
+    "custom": ["Amounts always show the currency code", "Primary buttons are full width on mobile"]
+  }
+}
